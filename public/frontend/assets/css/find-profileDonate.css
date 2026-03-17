@@ -1,0 +1,326 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  background-image: url(../images/backgrounds/body1.png);
+  font-family: "Open Sans", sans-serif;
+  overflow-x: hidden !important;
+}
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+
+  font-family: Fatfrank1;
+
+  font-weight: 400;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+
+  font-family: Fatfrank2;
+
+  font-weight: 500;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+
+  font-family: Fatfrank3;
+
+  font-weight: 600;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+
+  font-family: Jelle;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+
+  font-family: Montserrat-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+
+  font-family: Montserrat;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans;
+
+}
+
+@font-face {
+  font-family: "Have Heart Two";
+  src: url(/colourBlast/public/fonts/have-heart-two.otf) format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.fpd-sec {
+  background-image: url(../images/backgrounds/reg-map.png);
+  position: relative;
+  z-index: 99;
+  margin-top: -250px;
+  padding-top: 220px;
+  padding-bottom: 80px;
+}
+
+.fpd-text {
+  text-align: center;
+}
+
+.fpd-text p {
+  color: #353535;
+  font-size: 25px;
+  line-height: 33px;
+  letter-spacing: 0.15rem;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* form */
+
+.fpd-form {
+  margin: 0 auto;
+  max-width: 40.2rem;
+  width: 100%;
+  position: relative;
+  margin-top: 60px;
+}
+
+.fpd-form input {
+  width: 100%;
+  background-color: #10a7d8;
+  border-radius: 40px;
+  padding: 15px 160px 15px 70px;
+  box-sizing: border-box;
+  border: 1px solid #10a7d8;
+  font-size: 1.6rem;
+  line-height: 1.3;
+  color: #fff;
+  outline: 0;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.fpd-form input::placeholder {
+  color: #fff;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 21px;
+}
+
+.fpd-form span {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+}
+
+.fpd-form button {
+  position: absolute;
+  top: 15%;
+  right: 2%;
+  max-width: 100%;
+  cursor: pointer;
+  outline: 0;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  border: 1px solid #fff;
+  border-radius: 40px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #ffffff;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #e5178a;
+  padding: 10px 25px;
+  padding: 7px 30px;
+  transition: all 0.5s ease;
+  font-family: Fatfrank3;
+}
+
+.cs-sec {
+  background-image: url(../images/backgrounds/cs-purple.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  background-size: 100% 100%;
+  padding: 200px 50px 300px;
+}
+
+.cs-p p {
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 19px;
+  margin: 20px 0;
+  padding: 0 20px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.cs-heading h1 {
+  font-size: 50px;
+  font-family: "FatFrank1", sans-serif;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  word-spacing: 10px;
+  margin-top: 80px;
+}
+
+.cs-btn {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.cs-btn button {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 121px 121px 121px 121px;
+  box-shadow: 0 2px 1px 1px #b40056;
+  background: linear-gradient(370deg, #9b0659 0, #e82c94 7%);
+  color: #fff !important;
+  padding: 8px 40px;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 0;
+  transition: 0.2s;
+  border: 0;
+}
+
+.cs-btn button:hover {
+  box-shadow: 0 2px 1px 1px #e82c94;
+}
+
+.will-sec {
+  padding: 50px 0 80px;
+}
+
+.will-img img {
+  width: 100%;
+}
+
+/* Trouble */
+
+.trouble-sec {
+  background-image: url(../images/backgrounds/trouble-background.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  background-size: cover;
+  padding: 260px 0 280px;
+}
+
+.trouble-text {
+  text-align: center;
+}
+
+.trouble-text h1 {
+  font-size: 60px;
+  font-family: FatFrank3;
+  color: rgb(255, 255, 255);
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  paint-order: stroke;
+  text-align: center;
+  font-weight: 900;
+  -webkit-text-stroke: 12px black;
+  margin-bottom: 50px;
+}
+
+.trouble-text p {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  text-align: center;
+  display: block;
+  padding-bottom: 10px;
+  line-height: 30px;
+}
+
+.trouble-btn {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.trouble-btn a {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 121px 121px 121px 121px;
+  box-shadow: 0 2px 1px 1px #b40056;
+  background: linear-gradient(370deg, #9b0659 0, #e82c94 7%);
+  color: #fff !important;
+  padding: 8px 40px;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 0;
+  transition: 0.2s;
+}
+
+.trouble-btn a:hover {
+  box-shadow: 0 2px 1px 1px #e82c94;
+}

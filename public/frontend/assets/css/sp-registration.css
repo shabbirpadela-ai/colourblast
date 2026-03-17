@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  font-family: OpenSans;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+  font-family: Fatfrank1;
+  font-weight: 400;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+  font-family: Fatfrank2;
+  font-weight: 500;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+  font-family: Fatfrank3;
+  font-weight: 600;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+  font-family: Jelle;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+  font-family: Montserrat-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+  font-family: Montserrat;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+  font-family: OpenSans-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+  font-family: OpenSans;
+}
+
+.st-sec {
+  background-image: url(../images/banners/svgs-banner.jpeg);
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 370px;
+  max-height: 100%;
+  margin-top: -10px;
+  position: relative;
+  z-index: 100;
+}
+
+.st-h {
+  text-align: center;
+  transform: rotate(-5deg);
+  font-family: "FatFrank1" !important;
+  color: #fff;
+  line-height: 70px;
+  font-size: 80px;
+  top: 80px;
+  position: relative;
+  text-transform: uppercase;
+}
+
+.st-h::before {
+  content: attr(title);
+  position: absolute;
+  -webkit-text-stroke: 10px #15a6d6;
+  paint-order: stroke fill;
+  z-index: -1;
+  left: 0;
+  top: 0;
+}
+
+.st-h::after {
+  content: attr(title);
+  position: absolute;
+  -webkit-text-stroke: 19px #e82c94;
+  paint-order: stroke fill;
+  z-index: -2;
+  left: 0;
+  top: 0;
+}
+
+.close-sec {
+  background-color: #15a6d6;
+  padding: 100px 0 300px;
+}
+
+.close-h {
+  font-size: 70px;
+  font-family: "FatFrank1", sans-serif;
+  color: #000;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 6px #fff !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  padding: 40px 0 15px 0;
+}
+
+
+
+/*===============
+
+Media Query
+
+================*/
+
+@media screen and (max-width: 1299px) {
+    .st-h{
+        font-size: 60px;
+    }
+}
+@media screen and (max-width: 1199px) {
+    .st-h{
+        font-size: 50px;
+    }
+    .st-h::after {
+        -webkit-text-stroke: 15px #e82c94;
+    }
+}
+@media screen and (max-width: 991px) {
+    .st-h{
+        font-size: 45px;
+    }
+}
+@media screen and (max-width: 680px) {
+    .st-h{
+        font-size: 60px;
+    }
+}
+@media screen and (max-width: 540px) {
+    .st-h{
+        font-size: 40px;
+    }
+}
+
+
+
+
+

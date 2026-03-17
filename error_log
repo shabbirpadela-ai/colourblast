@@ -1,0 +1,351 @@
+[22-Jul-2025 17:07:16 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 17:09:33 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 17:09:56 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 17:11:21 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 17:16:20 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 17:19:57 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:16:12 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:16:35 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:18:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:19:54 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:20:13 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:21:14 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:25:33 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:27:33 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:41:19 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:41:49 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:56:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 18:57:25 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:04:56 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:05:10 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:05:27 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:05:42 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:06:34 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:06:59 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:09:31 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:14:41 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:17:10 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:18:00 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[22-Jul-2025 19:20:54 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:387) in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(322): header()
+#3 /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#6 /home/initelfx/public_html/colourBlast/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#8 {main}
+  thrown in /home/initelfx/public_html/colourBlast/vendor/symfony/http-foundation/Response.php on line 322
+[12-Oct-2025 11:26:11 UTC] PHP Fatal error:  Cannot use App\Models\Parent as Parent because 'Parent' is a special class name in /home/initelfx/public_html/colourBlast/app/Http/Controllers/StripePaymentController.php on line 12
+[12-Oct-2025 11:44:01 UTC] PHP Fatal error:  Cannot use App\Models\Parent as Parent because 'Parent' is a special class name in /home/initelfx/public_html/colourBlast/app/Http/Controllers/StripePaymentController.php on line 12
+[16-Dec-2025 01:40:48 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\HomeController::helpGuide() in /home/initelfx/public_html/colourBlast-dev/app/Http/Controllers/HomeController.php on line 90

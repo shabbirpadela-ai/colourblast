@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  font-family: OpenSans;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+  font-family: Fatfrank1;
+  font-weight: 400;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+  font-family: Fatfrank2;
+  font-weight: 500;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+  font-family: Fatfrank3;
+  font-weight: 600;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+  font-family: Jelle;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+  font-family: Montserrat-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+  font-family: Montserrat;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+  font-family: OpenSans-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+  font-family: OpenSans;
+}
+
+.faq-sec {
+  background-image: url(../images/backgrounds/faq.png);
+  padding: 100px 0 400px;
+}
+
+.faq-h {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.faq-h h1 {
+  font-size: 70px;
+  font-family: "FatFrank1", sans-serif;
+  color: #f1e70d;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 9px black !important;
+  paint-order: stroke fill;
+  font-weight: 900;
+}
+
+.accordion {
+  margin: 0 50px !important;
+}
+
+.accordion-item {
+  margin-bottom: 18px;
+  border: 0 !important;
+  outline: 0 !important;
+}
+
+.accordion-header button {
+  background-color: #01a3d2 !important;
+  font-size: 25px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: bold;
+  line-height: 1.3;
+  color: #fff !important;
+  letter-spacing: 0.5px;
+  border-top-left-radius: 15px !important;
+  border-top-right-radius: 15px !important;
+  border-bottom-right-radius: 15px !important;
+  border-bottom-left-radius: 15px !important;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: -1px 2px 4px 0px #555;
+  z-index: 10;
+  position: relative;
+}
+
+.accordion-body {
+  background-color: #037fa8 !important;
+  font-size: 19px;
+  color: #fff;
+  line-height: 30px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  top: -10px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border: 0 !important;
+  outline: 0 !important;
+  padding: 25px 25px !important;
+}
+
+.accordion-button::after {
+  background-image: url(../icons/open.png) !important;
+  transform: scale(2) !important;
+  margin-right: 10px;
+}
+
+.accordion-button:not(.collapsed)::after {
+  background-image: url(../icons/close.png) !important;
+  transform: unset !important;
+  transform: scale(2.5) !important;
+}
+
+.accordion-button:focus {
+  box-shadow: -1px 2px 4px 0px #555 !important;
+}
+
+
+/*===============
+
+Media Query
+
+================*/
+
+@media screen and (max-width: 991px) {
+    .accordion {
+        margin: 0 !important;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .faq-sec .container{
+        max-width: 100%;
+        padding: 0 20px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .accordion-header button {
+        font-size: 18px;
+    }
+    .accordion-body {
+        font-size: 15px;
+        line-height: 25px;
+        margin: 0 3px;
+    }
+    .faq-h h1 {
+        font-size: 55px;
+    }
+    .faq-sec {
+        padding: 100px 0 250px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .accordion-button::after {
+        transform: scale(1.4) !important;
+        margin-right: -5px;
+    }
+    .accordion-header button {
+        font-size: 16px;
+    }
+    .accordion-button:not(.collapsed)::after{
+        transform: scale(1.4) !important;
+        margin-right: -5px;
+    }
+    .accordion-body {
+        font-size: 14px;
+        line-height: 21px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+

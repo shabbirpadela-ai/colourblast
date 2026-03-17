@@ -1,0 +1,573 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  font-family: "Open Sans", sans-serif;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+  font-family: Fatfrank1;
+  font-weight: 400;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+  font-family: Fatfrank2;
+  font-weight: 500;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+  font-family: Fatfrank3;
+  font-weight: 600;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+  font-family: Jelle;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+  font-family: Montserrat-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+  font-family: Montserrat;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+  font-family: OpenSans-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+  font-family: OpenSans;
+}
+
+/* Register Banner */
+
+.reg-banner {
+  background-image: url(../images/banners/register.png);
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 800px;
+  max-height: 100%;
+  margin-top: -15px;
+  position: relative;
+  z-index: 100;
+}
+
+.map-sec {
+  background-image: url(../images/backgrounds/reg-map.png);
+  position: relative;
+  /*z-index: 99;*/
+  margin-top: -250px;
+  padding-top: 95px;
+  padding-bottom: 350px;
+}
+
+.regPage-map{
+    padding-bottom: 295px;
+}
+
+.map-text {
+  text-align: center;
+}
+
+.map-text.register-h h1 {
+    font-size: 50px;
+    font-family: FatFrank1;
+    color: #f1e70d;
+    letter-spacing: 0.1rem;
+    line-height: normal;
+    -webkit-text-stroke: 10px black !important;
+    paint-order: stroke fill;
+    text-align: center;
+    font-weight: 900;
+    margin-bottom: 20px;
+    margin-top: 50px;
+    padding: 0 35px;
+}
+
+.map-text p {
+  color: #353535;
+  font-size: 25px;
+  line-height: 33px;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 25px;
+}
+
+.the_map {
+  text-align: center;
+  margin: 20px;
+}
+
+.the_map svg {
+  max-width: 585px !important;
+  max-width: 470px !important;
+}
+
+.regRow{
+    background: #ffffff29;
+    box-shadow: 0px 0px 8px 2px #6060608f;
+    outline: 0;
+    border-radius: 30px;
+    margin-top: 80px !important;
+    position: relative;
+    z-index: 210;
+}
+
+.regRow .col-lg-6:nth-child(2){
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+        background: #15a6d6;
+}
+
+/* form */
+
+.map-form {
+  margin: 0 auto;
+  max-width: 40.2rem;
+  max-width: 36.2rem;
+  width: 100%;
+  position: relative;
+  margin-top: 35px;
+}
+
+.map-form input {
+  width: 100%;
+  background-color: #10a7d8;
+  border-radius: 40px;
+  padding: 15px 160px 15px 70px;
+  box-sizing: border-box;
+  border: 1px solid #10a7d8;
+  font-size: 1.6rem;
+  line-height: 1.3;
+  color: #fff;
+  outline: 0;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.map-form input::placeholder {
+  color: #fff;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 21px;
+}
+
+.map-form span {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+}
+
+.map-form button {
+  position: absolute;
+  top: 15%;
+  right: 2%;
+  max-width: 100%;
+  cursor: pointer;
+  outline: 0;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  border: 1px solid #fff;
+  border-radius: 40px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #ffffff;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #e5178a;
+  padding: 10px 25px;
+  padding: 7px 30px;
+  transition: all 0.5s ease;
+  font-family: Fatfrank3;
+}
+
+.need-help a {
+  text-decoration: none;
+  width: 300px;
+  height: 63px;
+  border: 2px solid #f32085;
+  border-radius: 121px 121px 121px 121px;
+  background-color: #f32085;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 28px;
+  color: #fff;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 45px;
+  box-shadow: 0px 3px 0px 1px #b40056;
+}
+
+.need-help:hover a {
+  box-shadow: 0px 3px 0px 1px #f32085;
+}
+
+#myUL li{
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+
+#myUL li a{
+    margin-top: 0px;
+    background-color: #08526a !important;
+    padding: 5px 10px !important;
+    font-size: 16px !important;
+    color: #fff !important;
+    width: 90%;  
+}
+
+#myUL li a:hover{
+    background-color: #10a7d8 !important;
+}
+
+.map-form {
+  position: relative;
+}
+
+#myUL {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/*============
+
+Media Query
+
+==============*/
+
+@media screen and (max-width: 2350px){
+    .reg-banner {
+        height: 990px;
+    }
+}
+@media screen and (max-width: 2100px){
+    .reg-banner {
+        height: 920px !important;
+    }
+}
+@media screen and (max-width: 1890px){
+    
+}
+@media screen and (max-width: 1750px){
+    
+}
+@media screen and (max-width: 1699px){
+    
+}
+@media screen and (max-width: 1399px){
+    
+}
+@media screen and (max-width: 1299px) {
+    .reg-banner {
+        height: 705px !important;
+    }
+    .map-sec {
+        padding-top: 285px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .reg-banner {
+        height: 645px !important;
+    }
+    .map-text p {
+        font-size: 19px;
+        line-height: 23px;
+        letter-spacing: unset;
+        margin-top: 15px;
+    }
+    .map-form {
+        margin-top: 20px;
+    }
+    .map-form button {
+        position: relative;
+        top: 0;
+        right: 0%;
+        width: 100%;
+        outline: 0;
+        letter-spacing: 2.5px;
+        border: 1px solid #fff;
+        background-color: #e5178a;
+        font-size: 20px;
+        color: #ffffff;
+        padding: 7px 10px;
+        margin-top: 2px;
+    }
+    .map-form input {
+        padding: 10px 15px 10px 60px;
+    }
+    .map-form span {
+        top: 17%;
+    }
+    .map-text.register-h h1 {
+        font-size: 40px;
+        -webkit-text-stroke: 7px black !important;
+        margin-bottom: 20px;
+        margin-top: 40px;
+        padding: 0 15px;
+    }
+}
+
+@media screen and (max-width: 1099px) {
+    .reg-banner {
+        height: 590px !important;
+    }
+}
+
+@media screen and (max-width: 1050px) {
+    .reg-banner {
+        height: 570px !important;
+    }
+}
+
+@media screen and (max-width: 999px) {
+    .reg-banner {
+        height: 540px !important;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .row.regRow {
+        flex-direction: column-reverse;
+    }
+    .regRow .col-lg-6:nth-child(2) {
+        border-top-right-radius: 25px;
+        border-bottom-right-radius: 0;
+        border-top-left-radius: 25px;
+    }
+    .map-form {
+        margin-bottom: 30px;
+    }
+}
+
+@media screen and (max-width: 891px) {
+    .reg-banner {
+        height: 485px !important;
+    }
+}
+
+@media screen and (max-width: 799px) {
+    .reg-banner {
+        height: 435px !important;
+    }
+    .map-text p {
+        font-size: 25px;
+        line-height: 33px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .map-text.register-h h1 {
+        font-size: 40px;
+        -webkit-text-stroke: 6px black !important;
+        margin-top: 35px;
+    }
+    .map-text p {
+        font-size: 18px;
+        line-height: 26px;
+        padding: 0 45px;
+    }
+    .map-form input::placeholder{
+        font-size: 15px;
+    }    
+    .map-form input {
+        padding: 5px 15px 7px 55px;
+        font-size: 25px;
+        line-height: 1.3;
+    }
+    .map-form span {
+        top: 13%;
+        left: 5%;
+    }
+    .map-form span svg{
+        width: 21px;
+        height: 21px
+    }
+    form.map-form {
+        margin-left: 10px;
+        margin-top: 30px;
+        margin-right: 10px;
+    }
+    .row.regRow {
+        margin-top: 45px !important;
+    }
+}
+
+@media screen and (max-width: 691px) {
+    .reg-banner {
+        height: 375px !important;
+    }
+}
+
+@media screen and (max-width: 630px) {
+    .reg-banner {
+        height: 345px !important;
+    }
+}
+
+@media screen and (max-width: 570px) {
+    .reg-banner {
+        height: 315px !important;
+    }
+    .map-text a {
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: normal;
+        padding: 0 20px;
+    }
+    .row.regRow {
+        margin: 0 20px;
+    }
+    .map-form button {
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width: 520px) {
+    .reg-banner {
+        height: 285px !important;
+    }
+    .map-form button {
+        top: 20%;
+        font-size: 16px;
+        padding: 7px 30px;
+    }
+    .map-text p {
+        font-size: 18px;
+        line-height: 22px;
+        letter-spacing: normal;
+    }
+}
+
+@media screen and (max-width: 475px){
+    .map-text.register-h h1 {
+        font-size: 28px;
+        -webkit-text-stroke: 4px black !important;
+        margin-top: 35px;
+        padding: 0 5px;
+    }
+    .map-text p {
+        font-size: 17px;
+        line-height: 21px;
+        letter-spacing: normal;
+        padding: 0 20px;
+    }
+    .regPage-map {
+        padding-bottom: 235px;
+        padding-top: 165px;
+    }
+    .map-form input {
+        padding: 0px 15px 7px 45px;
+        font-size: 25px;
+    }
+    .map-form span {
+        top: 9%;
+        left: 5%;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .map-text.register-h h1 {
+        font-size: 25px;
+        -webkit-text-stroke: 3px black !important;
+        margin-top: 27px;
+        padding: 0 5px;
+    }
+    .map-form input::placeholder{
+        font-size: 13px !important;
+    } 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

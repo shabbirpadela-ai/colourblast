@@ -1,0 +1,356 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  font-family: OpenSans;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+  font-family: Fatfrank1;
+  font-weight: 400;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+  font-family: Fatfrank2;
+  font-weight: 500;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+  font-family: Fatfrank3;
+  font-weight: 600;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+  font-family: Jelle;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+  font-family: Montserrat-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+  font-family: Montserrat;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+  font-family: OpenSans-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+  font-family: OpenSans;
+}
+
+.header-bottom {
+    padding-bottom: 350px;
+    background: url(https://initialdemo.com/colourBlast/public/frontend/assets/images/banners/headL.png) no-repeat, url(https://initialdemo.com/colourBlast/public/frontend/assets/images/banners/headR.png) no-repeat;
+    background-size: 51%;
+    background-position: left top, right top;
+    position: relative;
+    z-index: 1;
+    top: -25px;
+}
+.austin-center-logo {
+  text-align: center;
+}
+.austin-center-logo img {
+  width: 20%;
+}
+.fund-bar {
+  display: flex;
+  align-items: center;
+}
+.austin-img {
+  width: 17%;
+  text-align: center;
+  background: #fff;
+  border-radius: 50%;
+}
+.austin-img img {
+  width: 100%;
+}
+.bar-box {
+  width: 90%;
+  margin: 0 15px;
+}
+.bar-star {
+  width: 10%;
+  text-align: center;
+}
+.bar-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bar-flex span {
+  font-family: Jelle;
+  font-weight: 400;
+  text-transform: uppercase;
+  white-space: nowrap;
+  font-size: 15px;
+  color: #fff;
+}
+.bar .progress {
+  height: 40px;
+  border-radius: 50px;
+  background: #fff;
+}
+.cir-img {
+    width: 10%;
+    text-align: center;
+    background: unset;
+    border-radius: unset;
+}
+.hmf-btn a button{
+    text-transform: uppercase;
+}
+.toggle-purple.lead-main1 {
+    border-top-left-radius: 40px;
+}
+.toggle-purple.lead-main2 {
+    border-top-right-radius: 40px;
+}
+.toggle-purple.lead1-class {
+    border-radius: 40px 40px 0px 0px;
+}
+.toggle-purple.lead2-class {
+    border-radius: 40px 40px 0px 0px;
+}
+.hmf-back.lead-main-green {
+    border-radius: 0px 0px 40px 40px;
+}
+
+
+@media screen and (max-width: 1320px){
+    .hmf-btn a:nth-child(3) button{
+        margin-top: 10px;
+    }
+}
+@media screen and (max-width: 1199px){
+    .toggle-purple.lead-main1 .prp1 .prp1-h h1 {
+        font-size: 70px;
+        margin-top: -10px;
+        line-height: 50px;
+        margin-bottom: 35px;
+    }
+    .toggle-purple.lead-main2 .prp1 .prp1-h h1 {
+        font-size: 70px;
+        margin-top: -10px;
+        line-height: 50px;
+        margin-bottom: 35px;
+    }
+    .hmf-h h1 {
+        font-size: 50px;
+        -webkit-text-stroke: 8px black !important;
+    }
+}
+@media screen and (max-width: 1080px){
+    .toggle-purple.lead-main1 .prp1 .prp1-h h1 {
+        font-size: 60px !important;
+    }
+    .toggle-purple.lead-main2 .prp1 .prp1-h h1 {
+        font-size: 60px !important;
+    }
+}
+@media screen and (max-width: 991px){
+    .organisation-top.lead-main-top {
+        padding: 0px 0 35px;
+        margin-top: -200px;
+    }
+    .toggle-purple.lead-main1 {
+        border-top-left-radius: 40px;
+        border-radius: 40px 40px 40px 40px;
+        padding: 25px 20px 35px !important;
+    }
+    .toggle-purple.lead-main2 {
+        border-top-left-radius: 40px;
+        border-radius: 40px 40px 40px 40px;
+        padding: 25px 20px 35px !important;
+    }
+    .toggle-purple.lead-main1 .prp1 .prp1-h h1 {
+        font-size: 75px !important;
+        margin-bottom: 45px;
+    }
+    .toggle-purple.lead-main2 .prp1 .prp1-h h1 {
+        font-size: 75px !important;
+        margin-bottom: 45px;
+    }
+    .hmf-back.lead-main-green {
+        border-radius: 40px 40px 40px 40px;
+        margin-top: 10px;
+        padding: 30px 20px 30px !important;
+    }
+    .hmf-back.lead-main-green .hmf-p p {
+        font-size: 20px;
+        padding: 0 35px;
+    }
+    .hmf-back.lead-main-green .fund-bar {
+        padding: 0 40px;
+    }
+    .hmf-back button {
+        font-size: 16px;
+        padding: 10px 30px;
+        margin-bottom: 20px;
+    }
+}
+@media screen and (max-width: 826px){
+    .hmf-btn a:nth-child(3) button {
+        margin-top: 0px;
+    }
+    .hmf-back button {
+        margin-bottom: 15px;
+    }
+}
+@media screen and (max-width: 768px){
+    .hmf-h h1 {
+        font-size: 40px;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .hmf-back.lead-main-green .hmf-p {
+        margin: 15px 0 25px;
+    }
+    .hmf-back.lead-main-green .fund-bar .bar-box .bar .progress {
+        height: 28px;
+    }
+    .hmf-back.lead-main-green .fund-bar {
+        padding: 0 40px;
+        margin-top: 15px;
+    }
+    .toggle-purple.lead-main1 {
+        height: auto !important;
+    }
+    .toggle-purple.lead-main2 {
+        height: auto !important;
+    }
+}
+@media screen and (max-width: 680px){
+    .toggle-purple.lead-main1 .prp1 .prp1-h h1 {
+        white-space: normal;
+    }
+    .toggle-purple.lead-main2 .prp1 .prp1-h h1 {
+        white-space: normal;
+    }
+    .hmf-sec {
+        margin-bottom: 270px;
+    }
+}
+@media screen and (max-width: 520px){
+    .hmf-sec {
+        margin-bottom: 200px;
+    }
+}
+@media screen and (max-width: 580px){
+    .organisation-top.lead-main-top {
+        margin-top: -350px;
+    }
+    .hmf-back.lead-main-green .hmf-p p {
+        font-size: 17px;
+    }
+    .hmf-back button {
+        font-size: 14px;
+        padding: 10px 20px;
+        width: 245px;
+    }
+    .hmf-back.lead-main-green .fund-bar {
+        padding: 0px 15px;
+    }
+    .hmf-back.lead-main-green .fund-bar .bar-box .bar .progress {
+        height: 25px;
+    }
+    .toggle-purple.lead-main1 .prp1 .prp1-h h1 {
+        line-height: 40px !important;
+        font-size: 55px !important;
+    }
+    .toggle-purple.lead-main2 .prp1 .prp1-h h1 {
+        line-height: 40px !important;
+        font-size: 55px !important;
+    }
+    .hmf-h h1 {
+        font-size: 33px;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .hmf-back.lead-main-green .fund-bar .bar-box .bar-flex span {
+        font-size: 12px !important;
+    }
+}
+@media screen and (max-width: 480px){
+    .hmf-back.lead-main-green .fund-bar {
+        padding: 0px 15px;
+        flex-wrap: wrap !important;
+    }
+    .hmf-back.lead-main-green .fund-bar .cir-img {
+        width: 18% !important;
+    }
+    .toggle-purple.lead-main1 .prp1 .prp1-h h1 {
+        margin-bottom: 25px;
+    }
+    .hmf-back.lead-main-green .fund-bar {
+        padding: 0px 0px;
+    }
+}
+@media screen and (max-width: 420px){
+    .toggle-purple.lead-main1 {
+        padding: 25px 10px 35px !important;
+    }
+    .toggle-purple.lead-main2 {
+        padding: 25px 10px 35px !important;
+    }
+    .toggle-purple.lead-main1 .prp1 .prp1-lists .prp1-input .prp1-i1 {
+        width: 75px !important;
+    }
+    .toggle-purple.lead-main2 .prp1 .prp1-lists .prp1-input .prp1-i1 {
+        width: 75px !important;
+    }
+    .hmf-back.lead-main-green {
+        padding: 30px 10px 5px !important;
+    }
+    .hmf-back.lead-main-green .hmf-p p {
+        font-size: 16px;
+        padding: 0 20px;
+        line-height: normal;
+    }
+    .toggle-purple.lead-main1 .prp1 .prp1-h h1 {
+        line-height: 30px !important;
+        font-size: 50px !important;
+        padding: 0 15px;
+        margin-bottom: 25px;
+    }
+    .toggle-purple.lead-main2 .prp1 .prp1-h h1 {
+        line-height: 30px !important;
+        font-size: 50px !important;
+        padding: 0 15px;
+        margin-bottom: 25px;
+    }
+    .fund3-purp {
+        margin: 0 25px 0 200px;
+    }
+    .hmf-sec {
+        margin: 0 25px;
+    }
+}
+@media screen and (max-width: 390px){
+    
+}
+
+
+
+
+
+
+
+
+

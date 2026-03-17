@@ -1,0 +1,219 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  background-image: url(../images/backgrounds/body1.png);
+  font-family: "Open Sans", sans-serif;
+  overflow-x: hidden !important;
+}
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+
+  font-family: Fatfrank1;
+
+  font-weight: 400;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+
+  font-family: Fatfrank2;
+
+  font-weight: 500;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+
+  font-family: Fatfrank3;
+
+  font-weight: 600;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+
+  font-family: Jelle;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+
+  font-family: Montserrat-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+
+  font-family: Montserrat;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans;
+
+}
+
+@font-face {
+  font-family: "Have Heart Two";
+  src: url(/colourBlast/public/fonts/have-heart-two.otf) format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.toggle-purple2 {
+  background-image: url(../images/backgrounds/table-purple.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: auto;
+  margin-top: 60px;
+  padding: 40px 30px 60px;
+  background-size: 100% 100%;
+  margin: 50px auto;
+}
+
+.prp1-h {
+  text-align: center;
+}
+
+.prp1-h h1 {
+  font-size: 110px;
+  margin-top: -25px;
+  font-family: Have Heart Two;
+  font-weight: 400;
+  line-height: 60px;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 70px;
+}
+
+.prp1-input {
+  width: 95%;
+  justify-content: center;
+  margin: 0 auto;
+  overflow: unset;
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.toggle-purple2 .prp1-input .prp1-i1 {
+  width: 20%;
+  background-color: #441e52;
+  outline: 0;
+  border: 0;
+  border-right: 1px solid white;
+  border-top-left-radius: 40px;
+  border-bottom-left-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+  text-align: center;
+}
+
+.toggle-purple2 .prp1-input .prp1-i2 {
+  width: 60%;
+  background-color: #441e52;
+  outline: 0;
+  border: 0;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+}
+
+/* Pink Star */
+
+.is-sec {
+  background-image: url(../images/backgrounds/star-pink.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  background-size: 100% 100%;
+  padding: 200px 50px 300px;
+}
+
+.is-heading h1 {
+  font-size: 50px;
+  font-family: "FatFrank1", sans-serif;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  word-spacing: 10px;
+  margin-top: 80px;
+}
+
+.is-p {
+  margin: 20px 0 35px;
+}
+
+.is-p p {
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 19px;
+  margin: 20px 0;
+  padding: 0 20px;
+  color: #fff;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.is-stars {
+  text-align: center;
+}
+
+.is-stars img {
+  width: 60%;
+}

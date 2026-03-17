@@ -1,0 +1,396 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  background-image: url(../images/backgrounds/body1.png);
+  font-family: "Open Sans", sans-serif;
+  overflow-x: hidden !important;
+}
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+
+  font-family: Fatfrank1;
+
+  font-weight: 400;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+
+  font-family: Fatfrank2;
+
+  font-weight: 500;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+
+  font-family: Fatfrank3;
+
+  font-weight: 600;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+
+  font-family: Jelle;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+
+  font-family: Montserrat-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+
+  font-family: Montserrat;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans;
+
+}
+
+@font-face {
+  font-family: "Have Heart Two";
+  src: url(/colourBlast/public/fonts/have-heart-two.otf) format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.overview-sec {
+  padding: 50px 0 50px;
+}
+
+.comp-h {
+  text-align: center;
+}
+
+.comp-h h1 {
+  font-size: 60px;
+  font-family: "FatFrank1", sans-serif;
+  color: #f1e70d;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 9px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+}
+
+.campaign-data {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.camp-req h4 {
+  color: #004d67;
+  margin: 17px 0;
+  font-size: 22px;
+  font-weight: 600;
+  font-family: "FatFrank1", sans-serif;
+}
+
+.camp-price h4 {
+  color: #004d67;
+  margin: 17px 0;
+  font-size: 22px;
+  font-weight: 600;
+  font-family: "FatFrank1", sans-serif;
+}
+
+.campEvent-sec {
+  padding: 100px 0;
+}
+
+.campEvent-h h1 {
+  font-size: 60px;
+  font-family: "FatFrank1", sans-serif;
+  color: #f1e70d;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 9px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+}
+
+.campEvent-input {
+  gap: 35px;
+  display: flex;
+}
+
+.campEvent-input .campEvent-flex {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin: 15px 0;
+}
+
+.campEvent-flex label {
+  font-weight: 700;
+  font-family: "Open Sans", sans-serif;
+  font-size: 20px;
+  color: #000;
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+.campEvent-flex input {
+  padding: 5px 0 5px 15px;
+  font-size: 18px;
+  color: #fff;
+  font-family: "Open Sans";
+  font-weight: 700;
+  background-color: #634583;
+  border-radius: 50px;
+  width: 100%;
+  border: 2px solid #000;
+}
+
+.overview-sec {
+  padding: 50px 0 250px;
+}
+
+.overview-h h1 {
+  font-size: 60px;
+  font-family: "FatFrank1", sans-serif;
+  color: #f1e70d;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 9px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+}
+
+.overview-text p {
+  color: #004d67;
+  font-size: 22px;
+  font-family: "FatFrank1", sans-serif;
+  text-align: center;
+  margin-bottom: 0px;
+}
+
+.breakdown-h {
+  margin: 60px 0;
+}
+
+.breakdown-h h1 {
+  font-size: 60px;
+  font-family: "FatFrank1", sans-serif;
+  color: #f1e70d;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 9px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+}
+
+.breakdown-text p {
+  color: #004d67;
+  font-size: 22px;
+  font-family: "FatFrank1", sans-serif;
+  text-align: center;
+  margin-bottom: 35px;
+}
+section.campaign-sec {
+    margin-top: -130px;
+}
+/*==============
+
+Media Query
+
+===============*/
+
+@media screen and (max-width: 1399px){
+    .campaign-data {
+        margin: 0 100px !important;
+    }
+}
+@media screen and (max-width: 1199px){
+    .campEvent-sec .container .campEvent-h h1 {
+        font-size: 60px !important;
+        margin-bottom: 60px !important;
+    }
+}
+@media screen and (max-width: 991px){
+    .campaign-data {
+        margin: 0 !important;
+    }
+    .comp-h h1 {
+        font-size: 45px !important;
+        -webkit-text-stroke: 9px black !important;
+    }
+    .campEvent-sec .container .campEvent-h h1 {
+        font-size: 45px !important;
+        -webkit-text-stroke: 9px black !important;
+    }
+    .overview-h h1 {
+        font-size: 45px !important;
+        -webkit-text-stroke: 9px black !important;
+    }
+    .breakdown-h h1 {
+        font-size: 45px !important;
+        -webkit-text-stroke: 9px black !important;
+    }
+    .campEvent-sec .container{
+        max-width: 100%;
+        padding: 0 50px;
+    }
+    .cE-box {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+    }
+    .campEvent-sec {
+        padding: 50px 0 0 !important;
+    }
+    .breakdown-h {
+        margin: 30px 0;
+    }
+}
+@media screen and (max-width: 768px){
+    .comp-h h1 {
+        margin-bottom: 20px;
+    }
+    .campEvent-sec .container .campEvent-h h1 {
+        margin-bottom: 20px !important;
+    }
+    .overview-h h1 {
+        margin-bottom: 20px;
+    }
+    .breakdown-h h1 {
+        margin-bottom: 20px;
+    }
+    .cE-box {
+        grid-template-columns: repeat(auto-fit, minmax(100%, 1fr)) !important;
+    }
+}
+@media screen and (max-width: 715px){
+    .cE-div label {
+        height: auto !important;
+    }
+}
+@media screen and (max-width: 580px){
+    .campaign-data {
+        margin: 0 30px !important;
+    }
+    .comp-h h1 {
+        font-size: 40px !important;
+        -webkit-text-stroke: 9px black !important;
+    }
+    .campEvent-sec .container .campEvent-h h1 {
+        font-size: 40px !important;
+        -webkit-text-stroke: 9px black !important;
+    }
+    .overview-h h1 {
+        font-size: 40px !important;
+        -webkit-text-stroke: 9px black !important;
+    }
+    .breakdown-h h1 {
+        font-size: 40px !important;
+        -webkit-text-stroke: 9px black !important;
+    }
+    section.campaign-sec {
+        margin-top: -300px !important;
+    }
+}
+@media screen and (max-width: 530px){
+    .overview-sec {
+        padding: 50px 0 150px;
+    }
+}
+@media screen and (max-width: 475px){
+    .cE-div label {
+        font-size: 23px !important;
+    }
+    .comp-h h1 {
+        font-size: 28px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .campEvent-sec .container .campEvent-h h1 {
+        font-size: 28px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .overview-h h1 {
+        font-size: 28px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .breakdown-h h1 {
+        font-size: 28px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .camp-part h4 {
+        font-size: 18px;
+    }
+    .overview-text p {
+        font-size: 18px;
+    }
+    .breakdown-text p {
+        font-size: 18px;
+    }
+    .cE-box {
+        grid-template-columns: repeat(auto-fit, minmax(100%, 1fr)) !important;
+    }
+}
+@media screen and (max-width: 390px){
+    .cE-div label {
+        font-size: 20px !important;
+    }
+}
+

@@ -1,0 +1,400 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  font-family: OpenSans;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+  font-family: Fatfrank1;
+  font-weight: 400;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+  font-family: Fatfrank2;
+  font-weight: 500;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+  font-family: Fatfrank3;
+  font-weight: 600;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+  font-family: Jelle;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+  font-family: Montserrat-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+  font-family: Montserrat;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+  font-family: OpenSans-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+  font-family: OpenSans;
+}
+
+section.corporate-page {
+    margin: 70px 0 70px;
+}
+.cor-top {
+    text-align: center;
+    margin-top: -250px;
+}
+.cor-top p{
+    text-align: center;
+    font-weight: 600;    
+    font-size: 21px;
+    line-height: 28px;
+    margin-top: 25px;
+    padding: 0 160px;
+}
+.cor-top-logo img {
+    width: 18%;
+}
+.corSP-sec {
+    background: #5c3869;
+    padding: 20px 35px;
+    max-height: 510px;
+    height: 100%;
+    border-radius: 30px 0px 0px 0px;
+}
+.corSP-h h1{
+    color: #fff;
+    line-height: normal;
+    font-family: "FatFrank1";
+    font-size: 50px;
+    text-transform: uppercase;
+    -webkit-text-stroke: 9px black;
+    paint-order: stroke fill;
+    margin-top: 80px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.corSP-p p{
+    text-align: center;
+    font-weight: 600;
+    font-size: 19px;
+    line-height: 28px;
+    color: #fff;
+    margin-top: 10px;
+}
+.troBLUE-sec{
+    background: #10a7d8;
+    padding: 20px 35px;
+    max-height: 510px;
+    height: 100%;
+    border-radius: 0px 30px 0px 0px;
+}
+.troBLUE-h h1{
+    color: #fff;
+    line-height: normal;
+    font-family: "FatFrank1";
+    font-size: 50px;
+    text-transform: uppercase;
+    -webkit-text-stroke: 9px black;
+    paint-order: stroke fill;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.troBLUE-p p{
+    text-align: center;
+    font-weight: 600;
+    font-size: 19px;
+    line-height: 28px;
+    color: #fff;    
+    margin-top: 15px;
+    padding: 0 45px;
+}
+.troBLUE-btn{
+    text-align: center
+}
+.troBLUE-btn a button{
+    position: relative;
+    vertical-align: middle;
+    border-radius: 50px;
+    border: 2px solid #f32085;
+    background-color: #f32085;
+    box-shadow: 0px 3px 0px 1px #670735;
+    font-size: 17px;
+    color: #fff !important;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+    text-align: center;
+    padding: 5px 10px;
+    text-transform: uppercase;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.troBLUE-btn a button:hover {
+    box-shadow: 0px 3px 0px 1px #f32085;
+}
+.corporate-page .container .row .col-lg-6{
+    padding: 0;
+}
+.corporate-page .container .row .col-lg-12{
+    padding: 0;
+}
+.corSP-btn{
+    text-align: center
+}
+.corSP-btn a button{
+    position: relative;
+    vertical-align: middle;
+    border-radius: 50px;
+    border: 2px solid #f32085;
+    background-color: #f32085;
+    box-shadow: 0px 3px 0px 1px #670735;
+    font-size: 17px;
+    color: #fff !important;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+    text-align: center;
+    padding: 5px 10px;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+.corSP-btn a button:hover {
+    box-shadow: 0px 3px 0px 1px #f32085;
+}
+.will_help-sec{
+    margin-bottom: 250px;
+}
+.will_help-sec img{
+    width: 100%;
+    border-radius: 0px 0px 30px 30px;
+}
+
+/*===============
+
+Media Query
+
+================*/
+
+@media screen and (max-width:1399px) {
+    .corSP-sec {
+        max-height: 625px;
+    }
+    .troBLUE-sec {
+        max-height: 625px;
+    }
+    .corSP-h h1 {
+        margin-top: 140px;
+    }
+}
+@media screen and (max-width:1199px) {
+    .corSP-sec {
+        max-height: 680px;
+    }
+    .troBLUE-sec {
+        max-height: 680px;
+    }
+    .corSP-h h1 {
+        font-size: 40px;
+        -webkit-text-stroke: 8px black;
+    }
+    .troBLUE-h h1 {
+        font-size: 40px;
+        -webkit-text-stroke: 8px black;
+    }
+    .troBLUE-p p {
+        padding: 0 10px;
+    }
+    section.header-bottom.hb-cor {
+        top: -8px;
+    }
+}
+@media screen and (max-width: 991px) {
+    section.corporate-page {
+        margin: 50px 0 40px;
+    }
+    .corSP-sec {
+        max-height: unset;
+        border-radius: 30px 30px 30px 30px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+    .troBLUE-sec {
+        max-height: unset;
+        border-radius: 30px 30px 30px 30px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+    .corSP-h h1 {
+        margin-top: 10px;
+    }
+    .will_help-sec img {
+        border-radius: 30px 30px 30px 30px;
+    }
+    .cor-top p {
+        padding: 0 10px;
+    }
+    .cor-top-logo img {
+        width: 25%;
+    }
+}
+@media screen and (max-width: 768px) {
+    .top-heading.top-cop h1 {
+        font-size: 38px !important;
+        padding-top: 20px;
+        -webkit-text-stroke: 8px black !important;
+    }
+    .cor-top p {
+        padding: 0;
+    }
+    section.header-bottom.hb-cor {
+        top: 0px;
+    }
+}
+@media screen and (max-width: 620px) {
+    .corporate-page .container .row .col-lg-6 {
+        padding-right: calc(var(--bs-gutter-x) * .5);
+        padding-left: calc(var(--bs-gutter-x) * .5);
+    }
+    .corporate-page .container .row .col-lg-12 {
+        padding-right: calc(var(--bs-gutter-x) * .5);
+        padding-left: calc(var(--bs-gutter-x) * .5);
+    }
+}
+@media screen and (max-width: 580px) {
+    .corSP-h h1 {
+        font-size: 35px;
+        -webkit-text-stroke: 7px black;
+    }
+    .troBLUE-h h1 {
+        font-size: 35px;
+        -webkit-text-stroke: 7px black;
+    }
+    .will_help-sec {
+        margin-bottom: 200px;
+    }
+    section.header-bottom.hb-cor {
+        top: 5px;
+    }
+}
+@media screen and (max-width: 520px) {
+    .will_help-sec {
+        margin-bottom: 150px;
+    }
+    form.map-form.cor-map input {
+        padding: 10px 15px 10px 70px;
+    }
+    form.map-form.cor-map button {
+        position: relative;
+        background-color: #e5178a;
+        font-size: 20px;
+        color: #ffffff;
+        right: 0%;
+        width: 100%;
+    }
+    form.map-form.cor-map span {
+        top: 17%;
+        left: 6%;
+    }
+}
+@media screen and (max-width: 475px) {
+    form.map-form.cor-map input::placeholder {
+        font-size: 18px;
+    }
+}
+@media screen and (max-width: 420px) {
+    .top-heading.top-cop h1 {
+        font-size: 28px !important;
+        padding-top: 20px;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .cor-top p {
+        padding: 0 15px;
+        font-size: 18px;
+        line-height: 23px;
+        margin-top: 25px;
+    }
+    .corSP-sec {
+        max-height: 680px;
+        padding: 20px 20px;
+    }
+    .troBLUE-sec {
+        max-height: 680px;
+        padding: 20px 20px;
+    }
+    .corSP-h h1 {
+        font-size: 28px;
+        -webkit-text-stroke: 7px black;
+    }
+    .troBLUE-sec h1 {
+        font-size: 28px;
+        -webkit-text-stroke: 7px black;
+    }
+    .corSP-p p {
+        font-size: 18px;
+        line-height: 23px;
+        margin-bottom: 0;
+    }
+    .troBLUE-p p {
+        padding: 0;
+        font-size: 18px;
+        line-height: 23px;
+    }
+    form.map-form.cor-map input::placeholder {
+        font-size: 16px;
+    }
+    form.map-form.cor-map input {
+        padding: 5px 15px 10px 60px;
+    }
+    form.map-form.cor-map span {
+        top: 13%;
+        left: 6%;
+    }
+}
+@media screen and (max-width: 390px) {
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

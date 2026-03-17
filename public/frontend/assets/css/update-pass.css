@@ -1,0 +1,291 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  font-family: OpenSans;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+  font-family: Fatfrank1;
+  font-weight: 400;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+  font-family: Fatfrank2;
+  font-weight: 500;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+  font-family: Fatfrank3;
+  font-weight: 600;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+  font-family: Jelle;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+  font-family: Montserrat-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+  font-family: Montserrat;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+  font-family: OpenSans-i;
+}
+
+@font-face {
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+  font-family: OpenSans;
+}
+
+.header-bottom.hb-update {
+   height:500px;
+    background: url(https://initialdemo.com/colourBlast/public/frontend/assets/images/banners/headL.png) no-repeat, url(https://initialdemo.com/colourBlast/public/frontend/assets/images/banners/headR.png) no-repeat;
+    background-size: 51%;
+    background-position: left top, right top;
+    position: relative;
+    z-index: 1;
+    top: -25px;
+}
+
+.accountBox {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #5c3869;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: -320px;
+  margin-bottom: 300px;
+  position: relative;
+  z-index: 10;
+}
+
+.update-details-h{
+  text-align: center;
+}
+.update-details-h h1{
+  font-size: 60px;
+  font-family: "FatFrank1", sans-serif;
+  color: #f1e70d;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 9px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+}
+.accountRow {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.accountCol {
+  flex: 1;
+  min-width: 300px;
+}
+
+.accountField {
+  margin-bottom: 20px;
+}
+
+.accountLabel {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.accountInput {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.accountBtnWrap {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.accountUpdateBtn {
+  position: relative;
+  vertical-align: middle;
+  border: 2px solid #f32085;
+  border-radius: 50px;
+  background-color: #f32085;
+  box-shadow: 0px 3px 0px 1px #b40056;
+  padding: 9px 36px 9px;
+  font-size: 17px;
+  color: #fff !important;
+  font-family: "Open Sans", sans-serif;
+  font-weight: normal;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.accountUpdateBtn:hover {
+  box-shadow: 0px 3px 0px 1px #f32085;
+}
+
+.required_error{
+    display:none;
+    color:red;
+    font-size:12px;
+    margin-top:4px;
+}
+
+/*===============
+
+Media Query
+
+================*/
+
+@media screen and (max-width: 2350px) {
+    .accountBox {
+        margin-bottom: 400px;
+    }
+}
+@media screen and (max-width: 1699px) {
+    .accountBox {
+        margin-bottom: 350px;
+    }
+}
+@media screen and (max-width: 1599px) {
+    .accountBox {
+        margin-bottom: 300px;
+    }
+}
+@media screen and (max-width: 1199px) {
+    .header-bottom.hb-update {
+        top: -13px;
+    }
+}
+@media screen and (max-width: 991px) {
+    .accountBox {
+        max-width: 100%;
+    }
+    section.update-pass-sec {
+        padding: 0 50px;
+    }
+}
+@media screen and (max-width: 790px){
+    .accountRow {
+        gap: 15px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .accountRow {
+        gap: 5px;
+    }
+    .accountField {
+        margin: 0 5px 20px;
+    }
+    .update-details-h h1 {
+        margin-bottom: 35px;
+    }
+    .accountBtnWrap {
+        margin-top: 5px;
+    }
+    .header-bottom.hb-update {
+        top: 0px;
+    }
+    .accountBox {
+        margin-bottom: 200px;
+    }
+}
+@media screen and (max-width: 755px) {
+    .accountRow {
+        gap: 0px;
+    }
+}
+@media screen and (max-width: 620px) {
+    .update-details-h h1 {
+        font-size: 45px;
+        -webkit-text-stroke: 8px black !important;
+        margin-bottom: 20px;
+    }
+}
+@media screen and (max-width: 580px){
+    .header-bottom.hb-update {
+        top: 7px;
+    }
+}
+@media screen and (max-width: 520px) {
+    .update-details-h h1 {
+        font-size: 38px;
+        -webkit-text-stroke: 8px black !important;
+    }
+    .accountBox {
+        padding: 30px 10px;
+    }
+    section.update-pass-sec {
+        padding: 0 25px;
+    }
+}
+@media screen and (max-width: 475px) {
+    .update-details-h h1 {
+        font-size: 32px;
+        -webkit-text-stroke: 7px black !important;
+        margin-bottom: 20px;
+    }
+    .accountInput {
+        padding: 5px 10px;
+        font-size: 15px;
+    }
+    .accountBox {
+        margin-top: -350px;
+    }
+}
+@media screen and (max-width: 420px) {
+}
+@media screen and (max-width: 390px) {
+    .accountCol {
+        min-width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

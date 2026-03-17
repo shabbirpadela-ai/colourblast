@@ -1,0 +1,1970 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  background-image: url(../images/backgrounds/body1.png);
+  font-family: "Open Sans", sans-serif;
+  overflow-x: hidden !important;
+}
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+
+  font-family: Fatfrank1;
+
+  font-weight: 400;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+
+  font-family: Fatfrank2;
+
+  font-weight: 500;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+
+  font-family: Fatfrank3;
+
+  font-weight: 600;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+
+  font-family: Jelle;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+
+  font-family: Montserrat-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+
+  font-family: Montserrat;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans;
+
+}
+
+@font-face {
+  font-family: "Have Heart Two";
+  src: url(/colourBlast/public/fonts/have-heart-two.otf) format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* East Green */
+
+.eastGreen-sec {
+  padding: 50px 0 100px;
+}
+
+.eastGreen-background {
+  background-image: url(../images/backgrounds/austin-green.png);
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding: 50px 100px;
+}
+
+.eastGreen-h h1 {
+  font-size: 50px;
+  font-family: FatFrank3;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+}
+
+.eastGreen-p p {
+  font-family: "Open Sans";
+  font-weight: 700;
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  padding: 0 30px;
+}
+
+.austin-center-logo {
+  text-align: center;
+}
+
+.austin-center-logo img {
+  width: 20%;
+}
+
+.fund-bar {
+  display: flex;
+  align-items: center;
+}
+
+.austin-img {
+  width: 17%;
+  text-align: center;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.austin-img img {
+  width: 100%;
+}
+
+.bar-box {
+  width: 90%;
+  margin: 0 15px;
+}
+
+.bar-star {
+  width: 10%;
+  text-align: center;
+}
+
+.bar-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bar-flex span {
+  font-family: Jelle;
+  font-weight: 400;
+  text-transform: uppercase;
+  white-space: nowrap;
+  font-size: 15px;
+  color: #fff;
+}
+
+.bar .progress {
+  height: 40px;
+  border-radius: 50px;
+  background: #fff;
+}
+
+.total-profiles {
+  text-align: center;
+}
+
+.total-profiles span {
+  font-family: "Open Sans";
+  font-weight: 700;
+  font-size: 24px;
+  color: #fff;
+}
+
+.active-fund {
+  text-align: center;
+}
+
+.active-fund span {
+  font-family: "Open Sans";
+  font-weight: 700;
+  font-size: 24px;
+  color: #fff;
+}
+
+.eastGreen-btns {
+  text-align: center;
+  margin: 30px 0 50px;
+}
+
+.eastGreen-btns a {
+  margin: 0 5px;
+}
+
+.eastGreen-btns a:nth-child(1) {
+  background: #f32085;
+  padding: 9px 70px;
+  border-radius: 40px;
+  border: 0;
+  font-size: 23px;
+  font-family: FatFrank3;
+  color: white;
+  box-shadow: 0px 3px 0px #951251;
+  text-decoration: none;
+}
+
+.eastGreen-btns a:nth-child(1):hover {
+  box-shadow: 0px 3px 0px #f32085;
+}
+
+.eastGreen-btns a:nth-child(2) {
+  background: #634583;
+  padding: 9px 70px;
+  border-radius: 40px;
+  border: 0;
+  font-size: 23px;
+  font-family: FatFrank3;
+  color: white;
+  box-shadow: 0px 3px 0px #332343;
+  text-decoration: none;
+}
+
+.eastGreen-btns a:nth-child(2):hover {
+  box-shadow: 0px 3px 0px #634583;
+}
+
+/* fundYellow */
+
+.suh-purple_panel {
+  background: url(../images/backgrounds/4-dates.png) no-repeat;
+  background-size: 96% 100%;
+  width: 100%;
+  padding: 25px 0;
+}
+
+.suh-fundraising_panel_heading {
+  font-size: 85px;
+  font-family: "Have Heart Two";
+  color: white;
+  letter-spacing: 0.1rem;
+  line-height: 60px;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 24px;
+}
+
+.suh-share-page {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.suh-share-page p {
+  font-size: 80px;
+  font-family: "Have Heart Two";
+  color: white;
+  letter-spacing: 0.1rem;
+  line-height: 0;
+  margin-bottom: 95px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.fund-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  margin: 25px 50px;
+}
+
+.fund-social a svg {
+  background-color: #f1e70d;
+  border-radius: 50px;
+  padding: 10px;
+}
+
+.suh-btn-sponsor {
+  background: #f32085;
+  font-size: 20px;
+  padding: 10px 25px;
+  border-radius: 40px;
+  border: 0;
+  font-family: FatFrank3;
+  color: white;
+  box-shadow: 0px 3px 0px #951251;
+}
+
+.suh-btn-sponsor:hover {
+  box-shadow: 0px 3px 0px #f32085;
+  padding: 10px 25px 8px;
+}
+
+/* ====================== */
+
+.timer_mz {
+  margin-bottom: 25px;
+}
+
+.fundraising_closes_times .timer_mz .timer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.fundraising_closes_times .timer_mz .timer .circle {
+  position: relative;
+  width: 90px;
+  height: 90px;
+}
+
+.fundraising_closes_times .timer_mz .timer .circle svg {
+  fill: transparent;
+  width: 90px;
+  height: 90px;
+  border: 1px solid white;
+  border-radius: 50px;
+}
+
+.fundraising_closes_times .timer_mz .timer .circle circle:last-of-type {
+  stroke: transparent !important;
+}
+
+.fundraising_closes_times .timer_mz .timer .circle .count {
+  position: absolute;
+  top: 32px;
+  left: 23px;
+  font-size: 13px;
+  z-index: 5;
+  font-family: Fatfrank1;
+  font-weight: 400 !important;
+  font-size: 18px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #fff;
+}
+
+/* ========================= */
+/*      PROGRESS CIRCLES     */
+/* ========================= */
+
+.circle svg circle {
+  cx: 45;
+  cy: 45;
+  r: 42;
+}
+
+.progress-ring {
+  fill: none;
+  stroke: #71cacc;
+  stroke-width: 6;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: center;
+  stroke-dasharray: 282.6;
+  transition: stroke-dashoffset 0.3s ease;
+  display: none;
+}
+
+/* Kitna progress dikhana hai (example static values) */
+.days-ring {
+  stroke-dashoffset: calc(282.6 - (282.6 * 0.15)); /* 15% filled */
+}
+
+.hours-ring {
+  stroke-dashoffset: calc(282.6 - (282.6 * 0.25)); /* 25% */
+}
+
+.minutes-ring {
+  stroke-dashoffset: calc(282.6 - (282.6 * 0.35)); /* 35% */
+}
+
+.seconds-ring {
+  stroke-dashoffset: calc(282.6 - (282.6 * 0.45)); /* 45% */
+}
+
+/* */
+
+.suh-yellow_panel {
+  background: url(../images/backgrounds/yellow-panel.png) no-repeat;
+  background-size: 96% 100%;
+  width: 100%;
+  padding: 35px 0;
+}
+
+.suh-yellow-h h1 {
+  font-size: 55px;
+  font-family: FatFrank3;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-top: 40px;
+}
+
+.price-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 50px 0;
+}
+
+.price-circle span, .price-circle a span, .price-circle a {
+  color: #fff;
+  background-color: #634583;
+  padding: 20px 0px;
+  border-radius: 50px;
+  width: 70px;
+  height: 70px;
+  text-align: center;
+  font-family: Jelle;
+  text-decoration: none;
+}
+
+.others {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 30px;
+  margin: 50px 0;
+}
+
+.others span {
+  background-color: #8abe44;
+  border-radius: 50px;
+  color: #fff;
+  padding: 15px 15px;
+  width: 450px;
+  display: block;
+}
+
+.blue-btn {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.blue-btn button {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 121px 121px 121px 121px;
+  box-shadow: 0 2px 1px 1px #0183a7;
+  background: #03aad6;
+  color: #fff !important;
+  padding: 8px 40px;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 0;
+  transition: 0.2s;
+  border: 0;
+}
+
+.blue-btn button:hover {
+  box-shadow: 0 2px 1px 1px #03aad6;
+}
+
+/* purBadhes */
+
+.purBadges-sec {
+  padding: 100px 0;
+}
+
+.badges-back {
+  background: url(../images/backgrounds/sallyPurple.png) no-repeat;
+  background-size: 100% 100%;
+  width: 100%;
+  padding: 25px 0 50px;
+}
+
+.badg-h h1 {
+  font-size: 55px;
+  font-family: FatFrank3;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-top: 40px;
+}
+
+.badg-img {
+  text-align: center;
+  margin-top: 50px;
+  height: 110px;
+  width: 135px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badg-img img {
+  width: 65%;
+}
+
+.badg-box span {
+  display: flex;
+  justify-content: center;
+  font-family: Jelle;
+  color: white;
+  text-align: center;
+}
+
+/* toggle Green Table */
+
+.toggle-purple {
+  background-image: url(../images/backgrounds/green-table.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: auto;
+  margin-top: 60px;
+  padding: 40px 30px 60px;
+  background-size: 100% 100%;
+  margin: 50px auto;
+}
+
+.prp1-h {
+  text-align: center;
+}
+
+.prp1-h h1 {
+  font-size: 110px;
+  margin-top: -25px;
+  font-family: Have Heart Two;
+  font-weight: 400;
+  line-height: 60px;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 70px;
+}
+
+.prp1-input {
+  width: 95%;
+  justify-content: center;
+  margin: 0 auto;
+  overflow: unset;
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.prp1-input .prp1-i1 {
+  width: 20%;
+  background-color: #4a6d1b;
+  outline: 0;
+  border: 0;
+  border-right: 1px solid white;
+  border-top-left-radius: 40px;
+  border-bottom-left-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+  text-align: center;
+}
+
+.prp1-input .prp1-i2 {
+  width: 60%;
+  background-color: #4a6d1b;
+  outline: 0;
+  border: 0;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+}
+
+/* Note */
+
+.note-sec {
+  padding: 60px 0;
+}
+
+.note-back {
+  background-image: url(../images/backgrounds/note-back.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  padding: 40px 30px 60px;
+  background-size: 100% 100%;
+}
+
+.note-h h1 {
+  font-size: 40px;
+  font-family: FatFrank3;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 5px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-top: 40px;
+  text-transform: uppercase;
+}
+
+.note-h h1 span{
+    font-size: 43px;
+    font-family: FatFrank3;
+    color: #f32085;
+    letter-spacing: 0.1rem;
+    line-height: normal;
+    -webkit-text-stroke: 7px #ffffff !important;
+    paint-order: stroke fill;
+}
+
+.note-p p {
+  font-family: Jelle;
+  color: white;
+  text-align: center;
+  font-size: 22px;
+  margin-top: 30px;
+}
+
+/* Transparent */
+
+.transparent-sec {
+  padding: 80px 0 100px;
+  margin-bottom: 180px;
+}
+
+.trans-box {
+  background-color: #fff;
+  box-shadow: 0px 5px 22px 3px #00000052;
+  padding: 50px 60px;
+}
+
+.trans-h h1 {
+  font-size: 90px;
+  font-family: "Have Heart Two";
+  color: rgb(0, 0, 0);
+  letter-spacing: 0.1rem;
+  line-height: 55px;
+  margin-bottom: 95px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.trans-p p {
+  color: #666666;
+  font-family: OpenSans;
+  text-align: center;
+  font-weight: 600;
+  font-size: 22px;
+  padding: 0 60px;
+}
+
+
+/*================================== new css*/
+
+.eastGreen-sec {
+    padding: 50px 30px 100px;
+    margin-bottom: 265px;
+}
+
+.twogreenbox {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  box-shadow: 0px 0px 7px 3px #bfbfbf6e;
+  border-radius: 20px;
+  padding: 10px 15px 10px;
+  border: 0;
+  border-top: 6px solid #634583;
+  border-bottom: 6px solid #634583;
+  height: 365px;
+}
+
+.twogreenbox .container-fluid .row .col-lg-12 {
+  padding: 0;
+}
+
+.eastGreen-background {
+  background-image: unset;
+  width: 100%;
+  background: #8abe44;
+  background: transparent;
+  background-repeat: unset;
+  background-size: unset;
+  padding: 15px 15px;
+}
+
+.eastGreen-sec .container-fluid .row .col-lg-9 {
+  padding: 0;
+}
+
+.eastGreen-sec .container-fluid .row .col-lg-3.coltwobox {
+  padding: 0;
+}
+
+.eastGreen-h h1 {
+  font-size: 40px;
+  font-family: FatFrank3;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 6px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+}
+
+.eastGreen-p p {
+  font-family: "Open Sans";
+  font-weight: 700;
+  color: #000;
+  font-size: 17px;
+  text-align: center;
+  padding: 0 30px;
+}
+
+.toggle-purple {
+  background-image: unset;
+  background: #8abe44;
+  background: transparent;
+  background-repeat: no-repeat;
+  padding: 0px 5px 20px;
+  background-size: 100% 100%;
+  margin: 0;
+}
+
+.prp1-h h1 {
+    font-size: 75px !important;
+    margin-top: -15px !important;
+    font-family: Have Heart Two !important;
+    font-weight: 400 !important;
+    line-height: 35px !important;
+    text-align: center !important;
+    color: #634583 !important;
+    margin-bottom: 30px !important;
+}
+
+.prp1-input {
+  width: 100% !important;
+  justify-content: center !important;
+  margin: 0 auto !important;
+  overflow: unset !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 5px 0 !important;
+}
+
+.prp1-input .prp1-i1 {
+  width: 30%;
+  background-color: #634583;
+  outline: 0;
+  border: 0;
+  border-right: 1px solid white;
+  border-top-left-radius: 40px;
+  border-bottom-left-radius: 40px;
+  padding: 4px 15px;
+  color: #fff;
+  font-size: 15px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 21px;
+  text-align: center;
+}
+
+.prp1-input .prp1-i2 {
+  width: 60%;
+  background-color: #634583;
+  outline: 0;
+  border: 0;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  padding: 4px 15px;
+  color: #fff;
+  font-size: 15px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 21px;
+}
+.bar .progress {
+  height: 25px;
+  border-radius: 50px;
+  background: #fff;
+  border: 1px solid black;
+}
+.austin-img {
+  width: 15%;
+  text-align: center;
+  background: unset !important;
+  border-radius: unset !important;
+}
+.bar-star {
+  width: 14%;
+  text-align: center;
+}
+.bar-flex span {
+    font-family: Jelle;
+    font-weight: 400;
+    text-transform: uppercase;
+    white-space: nowrap;
+    font-size: 15px;
+    color: #000000;
+}
+.suh-purple_panel {
+  background-size: 96% 100%;
+  width: 100%;
+  padding: 25px 0 25px !important;
+  background: #634583;
+  height: 325px;
+    background: #ffffff;
+    box-shadow: 0px 0px 7px 3px #bfbfbf6e;
+    border-radius: 20px;
+    border: 0;
+    border-top: 6px solid #634583;
+    border-bottom: 6px solid #634583;
+    margin: 15px 0 15px;
+}
+
+.suh-fundraising_panel_heading {
+    font-size: 70px;
+    font-family: "Have Heart Two";
+    color: #634583;
+    letter-spacing: 0.1rem;
+    line-height: 25px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    margin-top: -20px;
+}
+
+.main_row .fundraising_closes_times.suh-fundraising_closes_times .timer_mz .timer {
+    margin: 40px 0 10px;
+}
+
+.fundraising_closes_times .timer_mz .timer .circle {
+  position: relative;
+  width: 60px;
+  height: 60px;
+}
+.fundraising_closes_times .timer_mz .timer .circle svg {
+  fill: transparent;
+  width: 62px;
+  height: 62px;
+  border: 1px solid #634583;
+  border-radius: 50px;
+}
+.fundraising_closes_times .timer_mz .timer .circle .count {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  font-size: 17px !important;
+  z-index: 5;
+  font-family: Fatfrank1;
+  font-weight: 400 !important;
+  text-align: center;
+  text-transform: capitalize;
+  color: #000;
+  width: 40px;
+  line-height: 19px;
+}
+.suh-share-page p {
+  font-size: 60px;
+  font-family: "Have Heart Two";
+  color: #f32085;
+  letter-spacing: 0.1rem;
+  line-height: 0;
+  margin-bottom: 45px;
+  font-weight: 400;
+  text-align: center;
+}
+.timer_mz {
+    margin-bottom: 8px !important;
+}
+.fund-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 10px 20px;
+}
+.fund-social a svg {
+  background-color: #f1e70d;
+  border-radius: 50px;
+  padding: 10px;
+  height: 45px;
+  width: 45px;
+}
+.main_row .col-lg-12.d-flex.justify-content-center img {
+  width: 40%;
+  margin-top: 10px;
+}
+.noteone .container-fluid {
+  padding: 0;
+}
+.note-back {
+  background-image: url(../images/backgrounds/note-back.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  padding: 40px 30px 60px;
+  background-size: 100% 100%;
+  background: #f32085;
+    background: #ffffff;
+    box-shadow: 0px 0px 7px 3px #bfbfbf6e;
+    border-radius: 20px;
+    padding: 10px 15px 10px;
+    border: 0;
+    border-top: 6px solid #f32085;
+    border-bottom: 6px solid #f32085;
+    height: 330px;
+}
+.note-p p {
+    font-family: Jelle;
+    color: #000000;
+    text-align: center;
+    font-size: 23px;
+    margin-top: 50px;
+    font-family: Jelle;
+}
+.suh-yellow_panel {
+  background: url(../images/backgrounds/yellow-panel.png) no-repeat;
+  background-size: 96% 100%;
+  width: 100%;
+  padding: 5px 0;
+  background: #f1e70d;
+  background: #ffffff;
+    box-shadow: 0px 0px 7px 3px #bfbfbf6e;
+    border-radius: 20px;
+    padding: 10px 15px 10px;
+    border: 0;
+    border-top: 6px solid #634583;
+    border-bottom: 6px solid #634583;
+    height: 365px;
+}
+.ed-blue input {
+    color: #000 !important;
+}
+.suh-yellow-h h1 {
+  font-size: 33px;
+  font-family: FatFrank3;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 5px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+.price-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0 20px;
+}
+.price-circle span {
+  color: #fff;
+  background-color: #634583;
+  padding: 16px 0px;
+  border-radius: 50px;
+  width: 55px;
+  height: 55px;
+  text-align: center;
+  font-family: Jelle;
+  font-size: 14px;
+}
+.others {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 30px;
+  margin: 25px 15px 20px;
+}
+.blue-btn button {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 121px 121px 121px 121px;
+  box-shadow: 0 2px 1px 1px #0183a7;
+  background: #03aad6;
+  color: #fff !important;
+  padding: 5px 30px;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0;
+  transition: 0.2s;
+  border: 0;
+}
+.blue-btn {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.badges-back {
+  background: url(../images/backgrounds/sallyPurple.png) no-repeat;
+  background-size: 100% 100%;
+  width: 100%;
+  padding: 25px 0 25px;
+  background: #634583;
+    box-shadow: 0px 0px 7px 3px #bfbfbf6e;
+    border-radius: 20px;
+    padding: 10px 15px 10px;
+    border: 0;
+    border-top: 6px solid #634583;
+    border-bottom: 6px solid #634583;
+    margin: 15px 0 15px;
+    height: 325px;
+}
+.badg-h h1 {
+  font-size: 38px;
+  font-family: FatFrank3;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 7px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+  margin-top: 5px;
+}
+
+.badg-h h2 {
+    font-size: 35px;
+    font-family: FatFrank3;
+    color: #f1e70d;
+    letter-spacing: 0.1rem;
+    line-height: normal;
+    -webkit-text-stroke: 7px black !important;
+    paint-order: stroke fill;
+    text-align: center;
+    font-weight: 900;
+    margin-top: 5px;
+}
+
+.rowbadge {
+    display: flex;
+    align-items: center;
+    flex-Wrap: wrap;
+    justify-content: space-between;
+}
+
+.badg-box {
+    width: 120px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.price-circle span, .price-circle a span, .price-circle a {
+    color: #fff;
+    background-color: #f32085;
+    padding: 18px 0px;
+    border-radius: 50px;
+    width: 60px;
+    height: 60px;
+    font-size: 17px;
+    text-align: center;
+    font-family: Jelle;
+    text-decoration: none;
+}
+.austin-center-logo {
+    text-align: center;
+    /*height: 105px;*/
+}
+.austin-center-logo img {
+    width: 18%;
+}
+#other_amount, #other_amount:active, #other_amount {
+    background: #f1e70d;
+    border-color: #f1e70d;
+}
+#other_amount, #other_amount:active, #other_amount:focus {
+    background: #f1e70d;
+    font-size: 15px !important;
+    font-weight: 900;
+    text-align: center;
+    border-color: #f1e70d;
+    padding: 7px 10px !important;
+}
+.badg-img {
+    text-align: center;
+    margin-top: 10px;
+}
+.badg-box span {
+    display: flex;
+    justify-content: center;
+    font-family: Jelle;
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+}
+.trans-box{
+    background: #ffffff;
+    box-shadow: 0px 0px 7px 3px #bfbfbf6e;
+    border-radius: 20px;
+    padding: 10px 15px 10px;
+    border: 0;
+    border-top: 6px solid #634583;
+    border-bottom: 6px solid #634583;
+    margin: 0px 0 15px;
+    height: 325px;
+}
+.trans-h h1 {
+    font-size: 150px;
+    font-family: "Have Heart Two";
+    color: rgb(0, 0, 0);
+    letter-spacing: 0.1rem;
+    line-height: 50px !important;
+    margin-bottom: 75px;
+    margin-top: -30px;
+    font-weight: 400;
+    text-align: center;
+}
+.trans-p {
+    color: #666666;
+    font-family: OpenSans;
+    text-align: center;
+    font-weight: 600;
+    /*font-size: 25px !important;*/
+    font-size: clamp(13px, 2vw, 25px) !important;
+    padding: 0 60px;
+}
+#step2 .ed-input {
+    margin: 0px 20px;
+}
+.ed-blue input {
+    margin: 3px 0px;
+    background: #004d67;
+    padding: 5px 20px !important;
+    border-radius: 50px;
+    border: 1px solid;
+    text-transform: capitalize;
+    font-size: 13px;
+    width: 100%;
+    font-family: Montserrat;
+    font-weight: 500;
+    color: #fff;
+}
+.ed-input {
+    margin: 10px 10px;
+}
+#total_donation {
+    text-align: center;
+    color: #fff !important;
+}
+.last-purple-card{
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    box-shadow: 0px 0px 7px 3px #bfbfbf6e;
+    border-radius: 20px;
+    padding: 10px 15px 10px;
+    border: 0;
+    border-top: 6px solid #634583;
+    border-bottom: 6px solid #634583;
+    height: 330px;
+}
+.tp-h h1{
+    font-size: 35px !important;
+    margin-top: unset !important;
+    font-family: 'Fatfrank1' !important;
+    font-weight: 400 !important;
+    line-height: 35px !important;
+    text-align: center !important;
+    color: #fff !important;
+    margin-bottom: 10px !important;
+}
+.py-h h1{
+    font-size: 35px;
+    margin-top: unset;
+    font-family: 'Fatfrank1';
+    font-weight: 400 !important;
+    line-height: 60px;
+    text-align: center;
+    color: #000;
+    margin-bottom: 0;
+    border-bottom: 0px;
+}
+.bar-star img {
+    width: 100%;
+}
+
+
+/*Media Query =================================================================
+===============================================================================*/
+
+@media screen and (max-width:1750px){
+    .eastGreen-sec {
+        padding: 50px 30px 55px;
+    }
+}
+@media screen and (max-width: 1599px) {
+    .eastGreen-sec {
+        padding: 50px 30px 20px;
+    }
+}
+@media screen and (max-width:1499px){
+    .eastGreen-sec {
+        padding: 50px 30px 20px;
+    }
+}
+@media screen and (max-width:1399px){
+    .badges-back {
+        height: auto;
+    }
+    .rowbadge {
+        justify-content: center;
+    }
+    .badg-box {
+        width: 175px;
+    }
+    .suh-purple_panel {
+        height: auto;
+        padding: 20px 0 25px !important;
+    }
+    h2.suh-fundraising_panel_heading {
+        padding: 0 25px;
+        line-height: 35px;
+    }
+    .suh-share-page p {
+        font-size: 75px;
+        margin: 22px 0 80px;
+    }
+    .fund-social a svg {
+        height: 52px;
+        width: 52px;
+    }
+    .main_row .col-lg-12.d-flex.justify-content-center img {
+        width: 42%;
+        margin-top: 17px;
+    }
+    .badg-img {
+        height: 95px;
+    }
+    .trans-p {
+        font-size: clamp(13px, 2vw, 22px) !important;
+    }
+    .tp-h h1 {
+        font-size: 32px !important;
+        white-space: nowrap;
+    }
+    .py-h h1 {
+        font-size: 34px;
+    }
+    .trans-h h1 {
+        font-size: 120px;
+        margin-bottom: 55px;
+    }
+}
+@media screen and (max-width:1359px){
+    .fundraising_closes_times .timer_mz .timer {
+        gap: 5px;
+    }
+    .eastGreen-sec {
+        padding: 50px 30px 10px;
+    }
+}
+@media screen and (max-width:1299px) {
+    .price-circle {
+        gap: 2px;
+        margin: 20px 0;
+    }
+    .austin-img {
+        width: 19%;
+        margin-right: 7px;
+    }
+    .austin-img img {
+        width: 115%;
+    }
+    .prp1-h h1 {
+        font-size: 73px !important;
+        margin-top: 0px !important;
+        margin-bottom: 35px !important;
+    }
+}
+@media screen and (max-width:1199px) {
+    .prp1-h h1 {
+        font-size: 65px !important;
+        margin-top: 0px !important;
+        margin-bottom: 35px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle svg {
+        width: 50px;
+        height: 50px;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle {
+        width: 50px;
+        height: 50px;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle .count {
+        top: 12px;
+        left: 5px;
+        font-size: 12px !important;
+        width: 40px;
+        line-height: 14px;
+    }
+    .suh-yellow-h h1 {
+        font-size: 24px;
+        margin-top: 8px;
+    }
+    .price-circle span, .price-circle a span, .price-circle a {
+        padding: 11px 0px;
+        width: 40px;
+        height: 40px;
+        font-size: 12px;
+        margin: 3px 5px;
+    }
+    .badg-img {
+        height: 70px;
+    }
+    .price-circle {
+        flex-wrap: wrap;
+    }
+    .trans-p {
+        font-size: clamp(13px, 2vw, 19px) !important;
+    }
+    .trans-h h1 {
+        font-size: 105px;
+        margin-bottom: 45px;
+    }
+    .badg-img img {
+        width: 55%;
+    }
+    .badg-h h1 {
+        font-size: 33px;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .badg-h h2 {
+        font-size: 30px;
+        -webkit-text-stroke: 6px black !important;
+    }
+    h2.suh-fundraising_panel_heading {
+        padding: 0 25px;
+        line-height: 30px;
+        font-size: 60px;
+    }
+    .suh-share-page p {
+        font-size: 70px;
+        margin: 5px 0 60px;
+    }
+    .austin-img img {
+        width: 100%;
+    }
+    .twogreenbox {
+        height: 315px;
+    }
+    .suh-yellow_panel {
+        height: 315px;
+    }
+    .price-circle {
+        margin: 5px 0;
+    }
+    input#other_amount {
+        width: 90%;
+        padding: 4px 9px !important;
+    }
+    .others {
+        margin: 15px 15px 15px;
+    }
+    /*.eastGreen-sec {*/
+    /*    padding: 0px 30px 100px;*/
+    /*}*/
+}
+@media screen and (max-width:1080px) {
+    .trans-h h1 {
+        font-size: 110px;
+        margin-bottom: 55px;
+    }
+    .badg-box span {
+        font-size: 13px;
+    }
+    .austin-img {
+        margin-right: 7px;
+    }
+}
+@media screen and (max-width:991px) {
+    .fundraising_closes_times .timer_mz .timer .circle {
+        width: 80px;
+        height: 80px;
+    }
+    .suh-purple_panel {
+        height: auto;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 95px;
+        margin-bottom: 25px;
+        padding-bottom: 50px;
+        margin-top: -15px;
+    }
+    .main_row .col-lg-12.d-flex.justify-content-center.mt-2 img {
+        width: 25%;
+        margin-top: 10px;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle svg {
+        width: 75px;
+        height: 75px;
+    }
+    .circle svg circle {
+        cx: 36 !important;
+        cy: 37 !important;
+        r: 34 !important;
+    }
+    .fundraising_closes_times .timer_mz .timer {
+        gap: 25px;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle .count {
+        top: 20px;
+        left: 16px;
+        font-size: 20px !important;
+        width: 45px;
+        line-height: 19px;
+    }
+    .suh-yellow-h h1 {
+        font-size: 35px;
+        margin-top: 8px;
+        margin-bottom: 15px;
+    }
+    .suh-yellow_panel {
+        height: auto;
+    }
+    .badges-back {
+        height: auto;
+    }
+    .note-back {
+        height: auto;
+        padding: 10px 15px 20px;
+        margin-top: 15px;
+    }
+    .trans-box {
+        height: auto;
+        padding-bottom: 25px;
+        margin: 0px 15px 15px;
+    }
+    .eastGreen-sec {
+        padding: 0px 30px 20px;
+    }
+    .note-h h1 {
+        font-size: 38px;
+        margin-top: 5px;
+    }
+    .note-h h1 span {
+        font-size: 42px;
+    }
+    .trans-h h1 {
+        font-size: 95px;
+        line-height: 55px !important;
+        margin-bottom: 45px;
+    }
+    .price-circle {
+        gap: 15px;
+    }
+    .price-circle span, .price-circle a span, .price-circle a {
+        padding: 18px 0px;
+        width: 65px;
+        height: 65px;
+        font-size: 18px;
+    }
+    .badg-box span {
+        font-size: 15px;
+        margin-bottom: 15px;
+    }
+    .twogreenbox {
+        height: auto;
+        flex-wrap: wrap;
+    }
+    .austin-img img {
+        width: 70%;
+    }
+    .fund-bar {
+        margin-top: 20px;
+    }
+    .bar-box {
+        width: 100%;
+        margin: 0 0px;
+    }
+    .eastGreen-h h1 {
+        font-size: 38px;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .eastGreen-p p {
+        font-size: 20px;
+        padding: 0 65px;
+    }
+    .prp1-h h1 {
+        font-size: 90px !important;
+        margin-top: -15px !important;
+        margin-bottom: 40px !important;
+        line-height: 45px !important;
+    }
+    .suh-share-page p {
+        font-size: 80px;
+        margin-bottom: 70px;
+        margin-top: 10px;
+    }
+    .austin-center-logo img {
+        width: 15%;
+        margin-top: 15px;
+    }
+    .others {
+        margin: 20px 15px 15px;
+    }
+    input#other_amount {
+        width: 90%;
+        padding: 5px 9px !important;
+        font-size: 20px !important;
+    }
+    h2.suh-fundraising_panel_heading {
+        padding: 0 25px;
+        line-height: 40px;
+        font-size: 95px;
+        margin-bottom: 60px;
+    }
+    .main_row .col-lg-12.d-flex.justify-content-center img {
+        width: 30%;
+        margin-top: 17px;
+    }
+    .last-purple-card {
+        height: auto;
+        margin: 0 15px 0;
+    }
+    #child_note {
+        font-size: 15px;
+    }
+    .header-bottom-profile {
+        top: -5px !important;
+    }
+    .trans-p {
+        padding: 0 25px !important;
+    }
+    .bar-star {
+        margin-left: 14px;
+    }
+    .noteone {
+        margin: 0 15px;
+    }
+    .prp1-h h1 br{
+        display: none;
+    }
+    .leftthree {
+        margin: 0 10px;
+    }
+}
+@media screen and (max-width:768px) {
+    .prp1-h h1 {
+        font-size: 70px !important;
+        line-height: 35px !important;
+    }
+    .note-h h1 {
+        font-size: 35px;
+        -webkit-text-stroke: 6px black !important;
+        margin-top: 10px;
+    }
+    .note-h h1 span {
+        font-size: 40px;
+    }
+    .note-p p {
+        margin-top: 35px;
+    }
+    .trans-h h1 {
+        font-size: 75px;
+        line-height: 25px !important;
+        margin-bottom: 40px;
+        margin-top: 0px;
+    }
+    .trans-p {
+        font-size: 18px !important;
+    }
+    .badg-box span {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+    .top-heading h1 {
+        font-size: 45px !important;
+        padding-top: 20px;
+    }
+    .eastGreen-sec {
+        padding: 0px 30px 10px;
+    }
+    .eastGreen-h h1 {
+        font-size: 33px;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .suh-yellow-h h1 {
+        font-size: 33px;
+        margin-top: 8px;
+        margin-bottom: 15px;
+    }
+    .austin-img img {
+        width: 85%;
+    }
+    .header-bottom-profile .top-logo.text-center img{
+        width: 25%;
+    }
+    .eastGreen-sec .container{
+        max-width: 100%;
+        padding: 0 40px;
+    }
+}
+@media screen and (max-width:625px) {
+    .eastGreen-p p {
+        font-size: 18px;
+        padding: 0 35px;
+    }
+    .note-h h1 {
+        font-size: 30px;
+    }
+    .note-h h1 span {
+        font-size: 35px;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 85px;
+        margin-bottom: 15px;
+        padding-bottom: 45px;
+        margin-top: -15px;
+    }
+    .fund-bar {
+        margin-top: 20px;
+    }
+    .header-bottom-profile {
+        top: 10px !important;
+    }
+    .header-bottom-profile .top-heading h1 {
+        font-size: 35px !important;
+        margin-bottom: 30px;
+    }
+    .header-bottom-profile .top-logo {
+        padding-top: 130px;
+    }
+    .price-circle {
+        gap: 0px;
+    }
+    .trans-h h1 {
+        line-height: 35px !important;
+        margin-top: -10px;
+    }
+}
+@media screen and (max-width:575px) {
+    .eastGreen-background {
+        padding: 5px 5px;
+    }
+    .badges-back {
+        padding: 22px 15px 10px;
+    }
+    .trans-h h1 {
+        margin-bottom: 30px;
+        line-height: 35px !important;
+    }
+    h2.suh-fundraising_panel_heading {
+        font-size: 80px;
+        margin-bottom: 20px;
+    }
+    .bar .progress {
+        height: 18px;
+    }
+    .austin-img {
+        width: 24%;
+        margin-right: 0px;
+    }
+    .austin-center-logo img {
+        width: 15%;
+        margin-top: 5px;
+    }
+    .bar-flex span {
+        font-size: 13px;
+    }
+    .price-circle {
+        gap: 0px;
+    }
+    .fundraising_closes_times .timer_mz .timer {
+        gap: 10px;
+    }
+    .main_row .col-lg-12.d-flex.justify-content-center img {
+        width: 45%;
+    }
+    .austin-img img {
+        width: 65%;
+    }
+    .eastGreen-sec .container {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+    .eastGreen-sec {
+        margin-bottom: 145px;
+        padding: 0px 30px 45px;
+    }
+}
+
+@media screen and (max-width:515px){
+    .eastGreen-sec {
+        margin-bottom: 120px;
+        padding: 0px 30px 45px;
+    }
+}
+
+@media screen and (max-width:515px) {
+    .fundraising_closes_times .timer_mz .timer {
+        gap: 5px;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 70px;
+        margin-bottom: 5px;
+        padding-bottom: 45px;
+        margin-top: -15px;
+    }
+    .austin-img img {
+        width: 80%;
+    }
+    .bar-star {
+        margin-left: 8px;
+    }
+}
+@media screen and (max-width:480px){
+    .austin-center-logo img {
+        width: 16%;
+        margin-top: 0px;
+    }
+    .eastGreen-h h1 {
+        font-size: 28px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .badg-h h1 {
+        font-size: 28px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .suh-yellow-h h1 {
+        font-size: 28px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .price-circle span, .price-circle a span, .price-circle a {
+        padding: 15px 0px;
+        width: 50px;
+        height: 50px;
+        font-size: 13px;
+    }
+    h2.suh-fundraising_panel_heading {
+        font-size: 60px;
+        line-height: 30px;
+    }
+    .trans-p {
+        padding: 0 5px;
+    }
+    .note-h h1 {
+        font-size: 28px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .note-h h1 span {
+        font-size: 32px;
+    }
+    .bar-flex span {
+        font-size: 10px;
+    }
+    .badg-box span {
+        margin-bottom: 5px;
+    }
+    .trans-box {
+        padding-bottom: 15px;
+    }
+    .prp1-input .prp1-i2 {
+        width: 75%;
+        padding: 4px 7px;
+    }
+    .header-bottom-profile .top-heading h1 {
+        font-size: 30px !important;
+        -webkit-text-stroke: 5px black !important;
+    }
+}
+@media screen and (max-width:450px) {
+    .fundraising_closes_times .timer_mz .timer .circle {
+        width: 65px;
+        height: 65px;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle svg {
+        width: 65px;
+        height: 65px;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle .count {
+        top: 18px;
+        left: 10px;
+        font-size: 15px !important;
+        width: 45px;
+        line-height: 15px;
+    }
+} 
+@media screen and (max-width:420px) {
+    .eastGreen-p p {
+        font-size: 14px;
+        padding: 0px 10px;
+    }
+    .trans-p {
+        padding: 0 5px !important;
+        font-size: 15px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer {
+        flex-wrap: wrap;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 55px;
+    }
+    .main_row .col-lg-12.d-flex.justify-content-center.mt-2 img {
+        width: 40%;
+        margin-top: 15px;
+    }
+    .fund-bar {
+        margin-top: 20px;
+        justify-content: center;
+    }
+    .fund-bar {
+        margin-top: 0px;
+        justify-content: center;
+    }
+    .bar-star img {
+        width: 95%;
+        margin: 15px 0px;
+    }
+    .top-heading h1 {
+        font-size: 25px !important;
+        padding-top: 15px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .last-purple-card {
+        padding: 10px 15px 10px;
+    }
+    .eastGreen-h h1 {
+        font-size: 22px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .badg-h h1 {
+        font-size: 22px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .badg-h h2 {
+        font-size: 21px;
+        -webkit-text-stroke: 4px black !important;
+    }
+    .suh-yellow-h h1 {
+        font-size: 22px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    h2.suh-fundraising_panel_heading {
+        font-size: 55px;
+        line-height: 31px;
+    }
+    .trans-h h1 {
+        line-height: 30px !important;
+        margin-top: -5px;
+        font-size: 60px;
+        margin-bottom: 30px;
+    }
+    .prp1-h h1 {
+        font-size: 60px !important;
+        line-height: 30px !important;
+        margin-bottom: 20px !important;
+        margin-top: -5px !important;
+    }
+    .toggle-purple {
+        padding: 0px 5px 5px;
+    }
+    .note-h h1 {
+        font-size: 22px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .note-h h1 span{
+        font-size: 26px;
+    }
+    .twogreenbox {
+        padding: 10px 15px 0px;
+    }
+    .eastGreen-sec {
+        padding: 0px 5px 10px;
+    }
+    .note-p {
+        margin-top: 10px;
+    }
+    .suh-share-page p {
+        font-size: 80px;
+        margin-bottom: 65px;
+        margin-top: 10px;
+    }
+    .header-bottom-profile .top-logo {
+        padding-top: 95px;
+    }
+}
+
+@media screen and (max-width: 390px){
+    .eastGreen-h h1 {
+        font-size: 18px;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .bar .progress {
+        height: 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

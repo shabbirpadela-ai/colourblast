@@ -1,0 +1,2464 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden !important;
+  background-color: #fff !important;
+  background-image: url(../images/backgrounds/body1.png);
+  font-family: "Open Sans", sans-serif;
+  overflow-x: hidden !important;
+}
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fat-frank-heavy.otf);
+
+  font-family: Fatfrank1;
+
+  font-weight: 400;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.otf);
+
+  font-family: Fatfrank2;
+
+  font-weight: 500;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/fonnts.com-FatFrank_Heavy-1.ttf);
+
+  font-family: Fatfrank3;
+
+  font-weight: 600;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Jellee-Roman.otf);
+
+  font-family: Jelle;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-Italic-VariableFont_wght.ttf);
+
+  font-family: Montserrat-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/Montserrat-VariableFont_wght.ttf);
+
+  font-family: Montserrat;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-Italic-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans-i;
+
+}
+
+
+
+@font-face {
+
+  src: url(/colourBlast/public/fonts/OpenSans-VariableFont_wdthwght.ttf);
+
+  font-family: OpenSans;
+
+}
+
+@font-face {
+  font-family: "Have Heart Two";
+  src: url(/colourBlast/public/fonts/have-heart-two.otf) format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.saint-sec {
+  padding: 100px 0 100px;
+}
+
+.saint-back {
+  background-image: url(../images/backgrounds//saint.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  background-size: 100% 100%;
+  height: auto;
+  padding: 50px 50px 80px;
+}
+
+.saint-h h1 {
+  font-family: Have Heart Two;
+  font-weight: 400;
+  font-size: 90px;
+  line-height: 45px;
+  text-align: center;
+  color: #fff;
+}
+
+.saint-p {
+  margin: 80px 0px 25px;
+}
+
+.saint-p p {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 33px;
+  text-align: center;
+  color: #fff;
+  padding: 10px 50px;
+}
+
+.hmf-sec {
+  padding: 0;
+  margin: 0 50px;
+  margin-bottom: 300px;
+}
+
+.hmf-sec .container-fluid{
+  padding: 0;
+}
+
+.hmf-back {
+  background-image: url(../images/backgrounds/eastGreen-background.png);
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding: 60px 100px;
+  background-image: unset;
+  background: #8abe44;
+}
+
+.hmf-h h1 {
+  font-size: 70px;
+  font-family: FatFrank3;
+  color: #fff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+}
+
+.hmf-p {
+  margin: 30px 0 40px;
+}
+
+.hmf-p p {
+  font-family: "Open Sans";
+  font-weight: 700;
+  color: white;
+  font-size: 22px;
+  text-align: center;
+}
+
+.hmf-btn {
+  text-align: center;
+}
+
+.hmf-back button {
+  background: #f32085;
+  font-size: 20px;
+  padding: 10px 65px;
+  border-radius: 40px;
+  border: 0;
+  font-family: "FatFrank1";
+  color: white;
+  box-shadow: 0px 3px 0px #951251;
+  transition: all 0.5s ease;
+}
+
+.hmf-back button:hover {
+  box-shadow: 0px 3px 0px #f32085;
+}
+
+.find-h {
+  text-align: center;
+}
+
+.find-h h1 {
+  font-size: 85px;
+  font-family: "FatFrank1", sans-serif;
+  color: #f1e70d;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+}
+
+.find-p {
+  text-align: center;
+}
+
+.find-p p {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 33px;
+  text-align: center;
+  padding: 0 60px;
+  color: #747474;
+  margin: 20px 0;
+}
+
+.map-form input {
+  width: 100%;
+  background-color: #8abe44;
+  border-radius: 40px;
+  padding: 15px 10px 18px 70px;
+  box-sizing: border-box;
+  border: 1px solid #8abe44;
+  font-size: 22px;
+  line-height: 1.3;
+  color: #fff;
+  outline: 0;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.map-form input::placeholder {
+  color: #fff;
+}
+
+.map-form {
+  margin: 0 auto;
+  max-width: 40.2rem;
+  width: 100%;
+  position: relative;
+  margin-top: 60px;
+}
+
+.map-form span {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+}
+
+.map-form button {
+  position: absolute;
+  top: 15%;
+  right: 2%;
+  max-width: 100%;
+  cursor: pointer;
+  outline: 0;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  border: 1px solid #fff;
+  border-radius: 40px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #ffffff;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #e5178a;
+  padding: 10px 25px;
+  padding: 7px 30px;
+  transition: all 0.5s ease;
+  font-family: Fatfrank3;
+}
+
+.suh-purple_panel {
+  background: url(../images/backgrounds/4-dates-pur.png) no-repeat;
+  height: 544px;
+  background-size: 96% 98%;
+  width: 100%;
+}
+
+.sc2-colm-pink {
+  background: url(../images/backgrounds/recent-donations.png) no-repeat;
+  height: 544px;
+  background-size: 96% 98%;
+  width: 100%;
+  padding: 40px 40px;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.stp-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 25%;
+}
+
+.stp-box h1 {
+  font-family: Have Heart Two;
+  font-weight: 400;
+  font-size: 75px;
+  color: #fff;
+  margin-top: -50px;
+  text-align: center;
+}
+
+.stp-p {
+  width: 75%;
+}
+
+.stp-p p {
+  font-family: Open Sans;
+  font-weight: 500;
+  font-size: 18px;
+  color: #fff;
+}
+
+.stp-p p span {
+  font-weight: 700;
+}
+
+.stp-img img {
+  width: 65%;
+}
+
+.centerPic-sec {
+  padding: 100px 0;
+}
+
+.center-pic {
+  text-align: center;
+}
+
+.center-pic img {
+  width: 90%;
+}
+
+/* purple yellow */
+
+.purpYellow-sec {
+  padding: 120px 0;
+}
+
+.recent-purple {
+  background-image: url(../images/backgrounds/4-dates-pur.png) !important;
+  height: 544px;
+  background-repeat: no-repeat;
+  background-size: 96% 94%;
+  width: 100%;
+  padding: 100px 0px;
+}
+
+.rp-h {
+  text-align: center;
+}
+
+.rp-h h1 {
+  font-size: 105px;
+  margin-top: -85px;
+  font-family: Have Heart Two;
+  font-weight: 400;
+  line-height: 60px;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 60px;
+  border-bottom: 0px;
+}
+
+.rp-flex {
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rp-flex input:nth-child(1) {
+  background-color: #004355;
+  outline: 0;
+  border: 0;
+  border-right: 1px solid white;
+  border-top-left-radius: 40px;
+  border-bottom-left-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+  width: 120px;
+  text-align: center;
+}
+
+.rp-flex input:nth-child(2) {
+  border-left: 1px solid #ffffff;
+  width: 70%;
+  background-color: #004355;
+  outline: 0;
+  border: 0;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+}
+
+.rd-yellow {
+  background-image: url(../images/backgrounds/rd-yellow.png);
+  height: 544px;
+  background-repeat: no-repeat;
+  background-size: 96% 94%;
+  width: 100%;
+  padding: 100px 0px;
+  margin-left: 45px;
+}
+
+.rd-yellow-h h1 {
+  font-size: 105px;
+  margin-top: -85px;
+  font-family: Have Heart Two;
+  font-weight: 400 !important;
+  line-height: 60px;
+  text-align: center;
+  color: #000;
+  margin-bottom: 60px;
+  border-bottom: 0px;
+}
+
+.rd-yel-flex {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.rd-yel-flex input {
+  background-color: #857f00;
+  outline: 0;
+  border: 0;
+  border-right: 1px solid white;
+  border-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+  text-align: center;
+  width: 80%;
+}
+
+/*  */
+
+.togg-row {
+  background: #f32085;
+  margin: 0 60px !important;
+  border-radius: 80px;
+  border: 3px solid #004355;
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+  top: 27%;
+}
+
+.toggle-switch {
+  width: 68px;
+  height: 45px;
+  background: #ccc;
+  border-radius: 25px;
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle-switch::before {
+  content: "";
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2.5px;
+  left: 3px;
+  transition: 0.3s;
+}
+
+input[type="checkbox"]:checked + .toggle-switch {
+  background: #4caf50;
+}
+
+input[type="checkbox"]:checked + .toggle-switch::before {
+  left: 26px;
+}
+
+#toggleDiv {
+  margin-bottom: 200px;
+  position: relative;
+  padding: 20px;
+  display: none;
+  margin-top: 70px;
+}
+
+.tgg-h {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.tgg-h h1 {
+  font-size: 55px;
+  font-family: "FatFrank1", sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Toggle 2 Backgrounds */
+
+.fund3-purp {
+    margin-bottom: unset;
+    margin: 0 50px 0;
+}
+
+.fund3-purp .container-fluid .row .col-lg-6{
+    padding: 0;
+}
+
+.toggle-purple {
+  background-image: url(../images/backgrounds/hide-purple.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: auto;
+  margin-top: 60px;
+  padding: 40px 30px 60px;
+  background-size: 100% 100%;
+  margin: 0;
+  background-image: unset;
+  background: #5c3869;
+  border-right: 1px solid white;
+}
+
+.prp1-h {
+  text-align: center;
+}
+
+.prp1-h h1 {
+  font-size: 80px;
+  margin-top: -25px;
+  font-family: Have Heart Two;
+  font-weight: 400;
+  line-height: 60px;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 70px;
+  white-space: nowrap;
+}
+
+.prp1-input {
+  width: 100%;
+  justify-content: center;
+  margin: 0 auto;
+  overflow: unset;
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.prp1-input .prp1-i1 {
+  width: 25%;
+  background-color: #441e52;
+  outline: 0;
+  border: 0;
+  border-right: 1px solid white;
+  border-top-left-radius: 40px;
+  border-bottom-left-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+  text-align: center;
+}
+
+.prp1-input .prp1-i2 {
+  width: 65%;
+  background-color: #441e52;
+  outline: 0;
+  border: 0;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 20px;
+  font-family: Open Sans;
+  font-weight: 700;
+  line-height: 33px;
+}
+
+/* Help Section */
+
+.help-sec {
+  position: relative;
+  background: url(../images/banners/help-banner.png) no-repeat center;
+  background-size: cover;
+  width: 100%;
+  height: 700px;
+  padding: 100px 0;
+  margin-top: 100px;
+}
+
+.help-heading-img {
+  margin-top: 130px;
+}
+
+.help-heading-img img {
+  width: 88%;
+}
+
+.downPink-sec {
+  background: url(../images/backgrounds/downPink.png) no-repeat center;
+  background-size: 100% 100%;
+  width: 100%;
+  height: 750px;
+  padding: 100px 0 0;
+  margin-bottom: 50px;
+  margin-top: -200px;
+  position: relative;
+}
+
+.pink-heading {
+  margin-top: 130px;
+}
+
+.pink-heading h1 {
+  font-family: FatFrank;
+  font-weight: 900;
+  font-size: 70px;
+  line-height: 82px;
+  text-align: center;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.pink-para p {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 33px;
+  text-align: center;
+  color: #fff;
+  margin: 25px 0 40px;
+  padding: 0 80px;
+}
+
+.pink-btn {
+  text-align: center;
+}
+
+.pink-btn button {
+  background: #03aad6;
+  font-size: 20px;
+  padding: 10px 65px;
+  border-radius: 40px;
+  border: 0;
+  font-family: "FatFrank1";
+  color: white;
+  box-shadow: 0px 3px 0px #005d75;
+  transition: all 0.5s ease;
+}
+
+.pink-btn button:hover {
+  box-shadow: 0px 3px 0px #03aad6;
+}
+
+/* ColorFul */
+
+.colorful-sec {
+  padding: 0px 100px;
+  margin-bottom: 300px;
+}
+
+.colorful-h {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.colorful-h h1 {
+  font-size: 50px;
+  font-family: Fatfrank1;
+  color: #f1e70d;
+  letter-spacing: 0.1rem;
+  line-height: normal;
+  -webkit-text-stroke: 10px black !important;
+  paint-order: stroke fill;
+  text-align: center;
+  font-weight: 900;
+}
+
+.TwoBox {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+}
+
+.colorPinkBox {
+  background-color: #f32085;
+  border-radius: 82px;
+  text-align: center;
+  padding: 15px 15px 40px;
+  position: relative;
+}
+
+.colorGreenBox {
+  background-color: #8abe44;
+  border-radius: 82px;
+  text-align: center;
+  padding: 15px 15px 40px;
+  position: relative;
+}
+
+.colorPink-img img,
+.colorGreen-img img {
+  width: 85%;
+}
+
+.colorful-arrow {
+  padding: 28px;
+  position: absolute;
+  bottom: -6%;
+  left: 43%;
+  border: 1px solid #17dbe5;
+  border-radius: 90px;
+  background-color: #17dbe5;
+  color: #fff;
+  transition: all 0.5s ease;
+  box-shadow: 0 2px 1px 1px #00000061;
+  z-index: 599;
+  cursor: pointer;
+}
+
+.colorful-arrow:hover {
+  border: 1px solid #e5178a;
+  background-color: #e5178a;
+  color: #ffffff;
+  transition: all 0.5s ease;
+}
+
+.colorful-arrow svg {
+  height: 22px;
+  width: 25px;
+}
+
+.colorful-bottomText p {
+  font-size: 18px;
+  font-family: "Open Sans", sans-serif;
+  color: #353535;
+  text-align: center;
+  line-height: 30px;
+  margin-top: 5rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  padding: 0 85px;
+}
+
+.parti-box .gp-pink .gp-inputs .gp-flex input:nth-child(1) {
+    width: 45% !important;
+}
+.cE-box{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr); 
+    gap:16px;
+}
+.Psponsor-flex input:nth-child(1) {
+    width: 75% !important;
+    font-weight: 600;
+}
+.Psponsor-flex input:nth-child(2) {
+    font-weight: 600;
+    padding: 9px 12px !important;
+}
+.bar-box {
+    width: 97%;
+    margin: 0 15px;
+}
+.sp-threebtns {
+    flex-wrap: wrap;
+}
+.swiper-slide {
+    display: block;
+}
+    
+/*.participants-h h1 {*/
+/*    font-family: FatFrank3;*/
+/*    letter-spacing: 0;*/
+/*    line-height: normal;*/
+/*    -webkit-text-stroke: unset !important;*/
+/*    paint-order: unset;*/
+/*    padding-left: 0;*/
+/*    padding-right: 0;*/
+/*    font-weight: 800;*/
+/*    color: #000000;*/
+/*    text-transform: uppercase;*/
+/*    text-align: center;*/
+/*    font-size: 50px;*/
+/*    margin-top: 0;*/
+/*}*/
+
+.participants-h h1 {
+    color: #f8ef21;
+    line-height: normal;
+    font-family: "FatFrank1";
+    font-size: 50px;
+    text-transform: uppercase;
+    -webkit-text-stroke: 9px black !important;
+    paint-order: stroke fill;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.card.c3 {
+    margin-top: 10px;
+}
+.saint-h h1{
+    font-size: 60px;
+    font-family: "FatFrank1", sans-serif;
+    color: #f1e70d;
+    letter-spacing: 0.1rem;
+    line-height: normal;
+    paint-order: stroke fill;
+    text-align: center;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin: 20px 0;
+    -webkit-text-stroke: 10px black !important;
+}
+/*=======================================================
+Media Query
+=========================================================*/
+@media screen and (max-width: 1950px){
+    .parti-btns div button {
+        width: 180px !important;
+    }
+    .parti-btns div .fifth-btn {
+        width: 100% !important;
+    }
+}
+@media screen and (max-width: 1850px){
+    .parti-btns div button {
+        width: 170px !important;
+    }
+}
+@media screen and (max-width: 1775px){
+    .parti-btns div button {
+        width: 160px !important;
+    }
+}
+@media screen and (max-width: 1675px){
+    .parti-btns div button {
+        width: 150px !important;
+    }
+    .bar-box {
+        width: 95% !important;
+        margin: 0 15px !important;
+    }
+}
+@media screen and (max-width: 1575px){
+    .parti-btns div button {
+        width: 140px !important;
+    }
+    .gp-pink {
+        margin: 0 0px;
+    }
+}
+@media screen and (max-width: 1485px){
+    .tf-box {
+        width: 155px;
+        margin: 15px 0;
+    }
+    .tf-box h4 {
+        padding: 0 15px;
+    }
+    .bar-box {
+        width: 85%;
+        margin: 0 0px;
+    }
+    .fund-bar {
+        margin-right: 20px;
+    }
+    .parti-btns div button {
+        width: 125px !important;
+    }
+    .inp-btn {
+        width: 430px !important;
+    }
+    .res-part {
+        gap: 15px !important;
+        flex-wrap: wrap !important;
+    }
+    .inp-btn input {
+        font-size: 17px !important;
+    }
+    .sp-threebtns {
+        gap: 5px !important;
+    }
+    .sp-threebtns button {
+        padding: 0px 10px !important;
+        width: 200px !important;
+        font-size: 12px !important;
+    }
+}
+@media screen and (max-width: 1450px){
+    .cE-div span {
+        padding: 5px 20px !important;
+        font-size: 15px !important;
+    }
+    .cE-div {
+        height: 170px !important;
+    }
+}
+@media screen and (max-width: 1399px){
+    .parti-btns div button {
+        width: 115px !important;
+    }
+    .cE-div label {
+        height: 80px !important;
+    }
+    .pr-div .pr-select {
+        gap: 25px;
+    }
+    .product-center_img img {
+        width: 100%;
+    }
+    .pr-heading h1 {
+        font-size: 35px !important;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .pr-btn button {
+        padding: 5px 30px !important;
+        margin-top: 10px !important;
+        width: 219px !important;
+        font-size: 20px !important;
+    }
+    .pr-p p {
+        padding: 10px 0 0 !important;
+    }
+    .swiper {
+        margin-top: 15px !important;
+    }
+    .sp-threebtns button {
+        font-size: 12px !important;
+        height: 50px !important;
+        width: 165px !important;
+    }
+    .bar-box {
+        width: 95% !important;
+        margin: 0 auto !important;
+    }
+    .sp-left-p p {
+        padding: 10px 25px !important;
+    }
+    .toggle-purple {
+        padding: 25px 20px 15px !important;
+    }
+}
+@media screen and (max-width: 1299px){
+    .dashbaord-imgText h1 {
+        font-size: 35px !important;
+        margin-left: 0px !important;
+        margin-bottom: 25px !important;
+    }
+    .campEvent-h h1 {
+       font-size: 45px !important;
+       margin: 15px 0 15px !important;
+    }
+    .fundraising-header h2 {
+        font-size: 25px !important;
+        margin: 0 0;
+    }
+    .card-heading h2 {
+        font-size: 25px !important;
+    }
+    .icon {
+        width: 30px;
+        height: 30px;
+        font-size: 23px;
+        margin-right: 8px;
+        top: -5px;
+    }
+    .top-h-and-icon {
+        font-size: 27px !important;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 27px !important;
+        margin-bottom: 15px !important;
+    }
+    .showing-real-data {
+        margin-top: 5px;
+    }
+    .bar-star img{
+        width: 50px;
+        margin: 5px 0px 0 6px;
+    }
+    .bar-p {
+        padding-top: 15px;
+    }
+    .parti-btns div button {
+        width: 100px !important;
+        font-size: 11px !important;
+    }
+    .cE-div label {
+        height: 90px !important
+    }
+    .cE-div {
+        height: auto !important;
+    }
+    .inp-btn {
+        width: 400px !important;
+    }
+    .sp-school-logo {
+        flex: 17% !important;
+    }
+    .sp-school-h h1 {
+        font-size: 40px !important;
+        -webkit-text-stroke: 7px black !important;
+        margin-left: 25px !important;
+    }
+    .gp-pink-text h1 {
+        font-size: 45px !important;
+        line-height: 24px !important;
+    }
+}
+@media screen and (max-width: 1199px){
+    .top-data-part label {
+        height: 60px !important;
+    }
+    .top-btnList {
+        justify-content: center !important;
+        flex-wrap: wrap;
+    }
+    .top-data-btn a button {
+        height: 45px !important;
+        width: 180px !important;
+        margin: 8px 12px 0 !important;
+    }
+    .fund-bar {
+        justify-content: center !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle {
+        width: 70px !important;
+        height: 70px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle .count {
+        color: #000 !important;
+        font-size: 18px !important;
+        top: 9px !important;
+        left: 0px !important;
+        line-height: 24px !important;
+        right: 0px !important;
+    }
+    .cir-img {
+        margin-bottom: 0px !important;
+        margin-right: 12px !important;
+    }
+    .bar-flex span {
+        font-size: 12px !important;
+    }
+   .grid-line3 {
+        grid-template-columns: 50% 50% !important;
+    }
+    .grid-line3 > :nth-child(3) {
+        grid-column: 1 / -1 !important;
+    }
+    .tf-box .data {
+        font-size: 24px !important;
+    }
+    .tf-box h4 {
+        font-size: 15px !important;
+    }
+    .top-h-and-icon {
+        font-size: 27px !important;
+    }
+    .tf-box {
+        width: 185px;
+        height: 110px;
+        margin: 15px 0;
+    }
+    .parti-btns div button {
+        width: 95px !important;
+        font-size: 10px !important;
+    }
+    .parti-btns div {
+        justify-content: center !important;
+        gap: 5px;
+    }
+    .cE-box{
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    .pr-div .pr-select {
+        gap: 15px;
+    }
+    .inp-btn {
+        width: 340px !important;
+    }
+    .inp-btn input {
+        font-size: 13px !important;
+    }
+    .sp-school-content {
+        grid-template-columns: 1fr !important;
+    }
+    .Psponsor-flex input:nth-child(1) {
+        width: 25% !important;
+    }
+    .Psponsor-flex input:nth-child(2) {
+        width: 75% !important;
+    }
+    .Psponsor-flex input:nth-child(1) {
+        font-size: 20px !important;
+    }
+    .Psponsor-flex input:nth-child(2) {
+        font-size: 20px !important;
+    }
+    .gp-star span img {
+        width: 10% !important;
+    }
+    .gp-card-text h1 {
+        font-size: 40px !important;
+        line-height: 25px !important;
+    }
+    .circle .count span:nth-child(1) {
+        font-size: 22px !important;
+    }
+    .circle .count span:nth-child(2) {
+        font-size: 20px !important;
+    }
+    .Counter-socialIcons i {
+        font-size: 40px !important;
+        padding: 12px !important;
+    }
+    .hmf-back .container .map-form input {
+        padding: 8px 140px 9px 70px !important
+    }
+    .hmf-back .container .map-form input::placeholder {
+        font-size: 20px !important;
+    }
+    .header-bottom {
+        top: -13px !important;
+    }
+}
+@media screen and (max-width: 1165px){
+    .top-data-btn a button {
+        width: 240px !important;
+        height: 55px !important;
+        font-size: 14px !important;
+    }
+    .parti-btns div {
+        justify-content: space-between !important;
+        gap: 0px;
+    }
+}
+@media screen and (max-width: 1140px){
+    .top-data-btn a button {
+        width: 215px !important;
+        height: 50px !important;
+        font-size: 13px !important;
+    }
+}
+@media screen and (max-width: 1080px){
+    .top-data-btn a button {
+        width: 195px !important;
+        height: 50px !important;
+        font-size: 12px !important;
+    }
+    .tf-box h4 {
+        padding: 0 0px !important;
+    }
+    .parti-new-box {
+        grid-template-columns: 1fr !important;
+    }
+    .parti-slider-img img {
+        width: 35% !important;
+    }
+    .parti-btns div button {
+        width: 325px !important;
+        font-size: 20px !important;
+    }
+    .gp-text h1 {
+        font-size: 85px !important;
+        line-height: 35px !important;
+        margin-top: -15px !important;
+        margin-bottom: 55px !important;
+    }
+    .gp-green {
+        margin: 25px 0 30px 0 !important;
+    }
+    .cl-dFlex {
+        margin: 30px 0 30px !important;
+    }
+    /*.bar-flex span {*/
+    /*    font-size: 20px !important;*/
+    /*}*/
+    .gp-pink-text h1 {
+        font-size: 75px !important;
+        line-height: 45px !important;
+    }
+    .parti-box .gp-pink .gp-inputs .gp-flex input:nth-child(1) {
+        font-size: 23px !important;
+    }
+    .parti-box .gp-pink .gp-inputs .gp-flex input:nth-child(2) {
+        font-size: 23px !important;
+    }
+    .inp-btn {
+        width: 300px !important;
+    }
+    .pr-heading h1 {
+        font-size: 29px !important;
+        -webkit-text-stroke: 4px black !important;
+    }
+    .pr-p p {
+        padding: 5px 0 0 !important;
+        font-size: 15px !important;
+        line-height: 20px !important;
+    }
+    .pr-btn button {
+        padding: 5px 10px !important;
+        margin-top: 10px !important;
+        width: 190px !important;
+        font-size: 18px !important;
+    }
+    .gp-pink {
+        margin: 0px 85px 0 !important;
+    }
+}
+@media screen and (max-width: 991px){
+    #nav-toggle:checked+.sch-sideBar {
+        width: 285px !important;
+    }
+    .sch-main {
+        margin-left: 0 !important;
+    }
+    .dt-buttons{
+        text-align: center;
+        margin: 15px;
+    }
+    .dataTables_filter label {
+        margin: 15px auto 10px;
+    }
+    .dataTables_wrapper .dataTables_length {
+        float: unset !important;
+        text-align: left !important;
+    }
+    .gp-pink-text h1 {
+        font-size: 65px !important;
+        line-height: 40px !important;
+    }
+    .sp-school-h h1 {
+        font-size: 32px !important;
+        -webkit-text-stroke: 5px black !important;
+        margin-left: 25px !important;
+    }
+    .sp-school-logo img {
+        width: 45% !important;
+    }
+    .dashbaord-imgText h1 {
+        font-size: 35px !important;
+        margin-left: 0px !important;
+        margin-bottom: 25px !important;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .pr-heading {
+        margin-top: 0px;
+        text-align: center;
+    }
+    .pr-heading h1 {
+        font-size: 55px !important;
+        -webkit-text-stroke: 8px black !important;
+        padding-top: 10px;
+    }
+    .pr-p p {
+        font-size: 23px !important;
+        line-height: 35px !important;
+        text-align: center;
+    }
+    .pr-btn {
+        text-align: center;
+    }
+    .pr-btn button {
+        width: 260px !important;
+        font-size: 25px !important;
+        margin-bottom: 20px;
+    }
+    .merchandise-sec .container{
+        max-width: 100%;
+    }
+    .pr-pink-b .row .col-lg-8 .swiper {
+        margin-top: 15px !important;
+        max-width: unset;
+        padding: 0 160px;
+    }
+    .pr-text {
+        padding-left: 0 !important;
+    }
+    .participants-h h1 {
+        padding: 0 0;
+    }
+    .col-lg-6.owl-col {
+        margin-top: 20px;
+    }
+    /*.colorful-arrow {*/
+    /*    bottom: -6% !important;*/
+    /*}*/
+    /*.colorful-arrow svg {*/
+    /*    height: 40px;*/
+    /*    width: 45px;*/
+    /*}*/
+    .rd-yellow {
+        margin-top: 70px !important;
+    }
+    .toggle-purple {
+        margin-top: 10px !important;
+    }
+    .rd-yellow-h h1 {
+        font-size: 40px !important;
+    }
+    .mainBox-sec {
+        margin-bottom: 240px !important;
+    }
+    /*.organ-top-img img {*/
+    /*    width: 25% !important;*/
+    /*}*/
+    .circle .count span:nth-child(1) {
+        font-size: 20px !important;
+    }
+    .circle .count span:nth-child(2) {
+        font-size: 17px !important;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 25px !important;
+        margin-bottom: 5px !important;
+    }
+    .share-h-btns h2 {
+        font-size: 25px;
+    }
+    .Counter-socialIcons i {
+        font-size: 30px !important;
+        padding: 10px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle {
+        width: 60px !important;
+        height: 60px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle .count {
+        top: 5px !important;
+    }
+    .hmf-back {
+        padding: 15px 0 15px !important;
+    }
+    .colorPink-img img, .colorGreen-img img {
+        width: 80% !important;
+    }
+    .share-h-btns h2 {
+        font-size: 25px !important;
+    }
+    .hmf-back .container .map-form span {
+        top: 15%;
+        left: 4%;
+    }
+    .TwoBox {
+        flex-direction: row !important;
+        gap: 40px !important;
+    }
+    .toggle-purple {
+        padding: 50px 20px 15px !important;
+    }
+    .full-lengthPurple .rp-flex input:nth-child(1) {
+        width: 125px !important;
+    }
+    .prp1-input .prp1-i1 {
+        width: 125px !important;
+    }
+    .suh-report-row {
+        padding: 10px 0px;
+    }
+    .bar.bar-two .progress {
+        height: 40px;
+    }
+    .barPink-flex span {
+        font-size: 20px !important;
+    }
+}
+@media screen and (max-width: 850px){
+    .participants-h h1 {
+        font-size: 38px;
+        -webkit-text-stroke: 8px black !important;
+    }
+}
+@media screen and (max-width: 768px){
+    .grid-line2 {
+        grid-template-columns: 1fr !important;
+    }
+    .grid-line3 > :nth-child(1),
+    .grid-line3 > :nth-child(2){
+        grid-column: 1 / -1;
+    }
+    .top-data-btn a button {
+        width: 190px !important;
+        height: 50px !important;
+        font-size: 13px !important;
+    }
+    .hp-btn {
+        font-size: 15px !important;
+        width: 120px !important;
+        padding: 5px 5px !important;
+    }
+    .side-twobtns .logOut-btn {
+        font-size: 15px !important;
+        width: 120px !important;
+        padding: 5px 5px !important;
+    }
+    .side-twobtns .shop-btn {
+        font-size: 15px !important;
+        width: 120px !important;
+        padding: 5px 5px !important;
+    }
+    .top-data-part label {
+        font-size: 14px !important;
+    }
+    .fundraising-total {
+        padding: 5px 7px !important;
+        font-size: 17px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer {
+        gap: 15px !important;;
+    }
+    .dashbaord-imgText h1 {
+        font-size: 27px !important;
+        margin-left: 0px !important;
+        margin-bottom: 25px !important;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .fund-bar {
+        flex-wrap: nowrap !important;
+    }
+    .with-barImg img {
+        width: 60% !important;
+    }
+    .bar-p {
+        padding-top: 0px;
+    }
+    .top-h-and-icon {
+        font-size: 35px !important;
+    }
+    .tf-box .data {
+        font-size: 35px !important;
+    }
+    .tf-box h4 {
+        font-size: 20px !important;
+    }
+    .the-four {
+        justify-content: center !important;
+        gap: 25px !important;
+    }
+    .sch-header .side-twobtns {
+        gap: 10px !important;
+    }
+    .suh-report-row .suh-reports-col {
+        margin-bottom: 20px;
+    }
+    .manage-pr-top .tb-p {
+        font-size: 15px !important;
+        line-height: 25px !important;
+        padding: 15px 5px !important;
+        margin: 15px 40px !important;
+    }
+    .parti-btns div button {
+        width: 250px !important;
+        font-size: 17px !important;
+    }
+    .participants-h h1 {
+        font-size: 35px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .gp-card-text h1 {
+        font-size: 60px !important;
+        line-height: 40px !important;
+    }
+    .ResourcesTemplates-sec .container{
+        max-width: 100%;
+        padding: 0 50px;
+    }
+    .res-part {
+        gap: 9px !important;
+        flex-wrap: wrap !important;
+        margin-bottom: 8px !important;
+    }
+    .inp-btn {
+        width: 270px !important;
+    }
+    .inp-btn input {
+        font-size: 12px !important;
+    }
+    .inp-btn button {
+        padding: 2px 9px 3px !important;
+        font-size: 13px !important;
+    }
+    .sponsor-pageContainer{
+        max-width: 100% !important;
+        padding: 0 50px;
+    }
+    .top-list{
+        grid-template-columns: repeat(2, 1fr) !important;;
+    }
+    .bar-flex span {
+        font-size: 16px !important;
+    }
+    .grid-line3 {
+        margin: 20px 5px 0px !important;
+    }
+    .fundraising-header h2 {
+        font-size: 35px !important;
+    }
+    .card-heading h2 {
+        font-size: 35px !important;
+    }
+    .campEvent-h h1 {
+        font-size: 55px !important;
+        margin: 15px 0 25px !important;
+    }
+    .sch-sideBar {
+        height: 100%;
+    }
+    .owl-form-control {
+        padding: 8px 15px !important;
+    }
+    .c-dropdown.dropdown-select {
+        padding: 8px 15px !important;
+    }
+    .owl-col input {
+        padding: 8px 15px !important;
+    }
+    .mainBox-sec .container{
+        max-width: 100% !important;
+        padding: 0 50px !important;
+    }
+    .hmf-back .container{
+        padding: 0px !important;
+    }
+    .hmf-back .container .map-form span {
+        top: 14%;
+        left: 5%;
+    }
+    .hmf-back .container .map-form span svg {
+        width: 25px;
+        height: 30px;
+    }
+    .main_row {
+        margin: 20px 20px 0 !important;
+    }
+    .hmf-back .container .map-form input {
+        width: 97% !important;
+    }
+    .hmf-back .container .map-form button {
+        width: 97% !important;
+    }
+    .find-p p {
+        padding: 0 30px;
+    }
+    .colorful-arrow {
+        bottom: -13% !important;
+        left: 41% !important;
+    }
+    .cir-img {
+        width: 10% !important;
+    }
+    .find-h h1 {
+        font-size: 35px !important;
+    }
+    .hmf-back {
+        padding: 20px 0 20px !important;
+    }
+    .hmf-back .container form.map-form {
+        margin-top: 10px;
+    }
+    .stp-p p {
+        font-size: 20px !important;
+    }
+    .header-bottom {
+        top: 0px !important;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 35px !important;
+        margin-bottom: 5px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle {
+        width: 80px !important;
+        height: 80px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle .count {
+        top: 12px !important;
+    }
+    .cE-div label {
+        height: auto !important;
+        font-size: 25px !important;
+    }
+}
+@media screen and (max-width: 730px){
+    .inp-btn {
+        width: 100% !important;
+    }
+    .inp-btn input {
+        font-size: 16px !important;
+    }
+    .inp-btn button {
+        padding: 2px 13px 3px !important;
+        font-size: 17px !important;
+    }
+}
+@media screen and (max-width: 700px){
+    .parti-btns div button {
+        font-size: 17px !important;
+    }
+}
+@media screen and (max-width: 680px){
+    .hp-btn {
+        font-size: 13px !important;
+        width: 110px !important;
+        padding: 5px 5px !important;
+    }
+    .side-twobtns .logOut-btn {
+        font-size: 13px !important;
+        width: 110px !important;
+        padding: 5px 5px !important;
+    }
+    .side-twobtns .shop-btn {
+        font-size: 13px !important;
+        width: 110px !important;
+        padding: 5px 5px !important;
+    }
+    .gp-pink {
+        margin: 0px 25px 0 !important;
+    }
+    .cir-img {
+        margin-bottom: 5px !important;
+    }
+    .participants-h h1 br{
+        display: none;
+    }
+    .new-res-h h1 {
+        font-size: 38px !important;
+        -webkit-text-stroke: 7px #000000 !important;
+    }
+    .ResourcesTemplates-sec .container {
+        max-width: 100%;
+        padding: 0 40px;
+    }
+    .sp-school-logo img {
+        width: 65% !important;
+    }
+    .colorPinkBox {
+        border-radius: 40px !important;
+    }
+    .colorGreenBox {
+        border-radius: 40px !important;
+    }
+    .colorful-arrow {
+        padding: 15px !important;
+    }
+    .colorful-arrow svg {
+        height: 20px;
+        width: 25px;
+    }
+    .toggle-purple {
+        height: 460px !important;
+    }
+    .bar .progress {
+        height: 28px !important;
+    }
+    .saint-h h1 {
+        font-size: 33px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .header-bottom {
+        top: 5px !important;
+    }
+    .cir-img.school-dash-cir-img {
+        margin-right: 0px !important;
+    }
+}
+@media screen and (max-width: 650px){
+    .suh-fundraising_panel_heading {
+        font-size: 23px !important;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 35px !important;
+        margin-bottom: 25px !important;
+    }
+    .Counter-socialIcons a {
+        margin: 0px 5px !important;
+    }
+}
+@media screen and (max-width: 640px){
+    .dashbaord-imgText .cir-img img {
+        width: 75% !important;
+    }
+    .top-data-btn a button {
+        width: 150px !important;
+        height: 44px !important;
+        font-size: 11px !important;
+    }
+    .side-head h2 {
+        font-size: 15px !important;
+    }
+    .cE-div label {
+        font-size: 28px !important;
+    }
+    .pr-heading h1 {
+        font-size: 45px !important;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .pr-btn button {
+        width: 220px !important;
+        font-size: 21px !important;
+        margin-bottom: 20px;
+    }
+    .pr-pink-b .row .col-lg-8 .swiper {;
+        padding: unset; 
+    }
+    .swiper-slide {
+        background-size: 57% 100%;
+    }
+    .product-center_img {
+        height: unset;
+        text-align: center;
+    }
+    .product-center_img img {
+        width: auto;
+    }
+    .parti-btns div button {
+        width: 225px !important;
+    }
+    .find-h h1 {
+        font-size: 35px !important;
+        padding: 0 25px !important;
+    }
+    .stp-p p {
+        font-size: 18px !important;
+    }
+    .suh-fundraising_panel_heading {
+        line-height: 30px !important;
+    }
+    .share-h-btns h2 {
+        line-height: 30px !important;
+    }
+}
+@media screen and (max-width: 591px){
+    .suh-fundraising_panel_heading {
+        line-height: normal !important;
+    }
+    .share-h-btns h2 {
+        line-height: normal !important;
+    }
+}
+@media screen and (max-width: 580px){
+    .top-list{
+        grid-template-columns: 1fr !important;
+    }
+    .top-data-btn a button {
+        width: 210px !important;
+        height: 50px !important;
+        font-size: 14px !important;
+    }
+    .side-head h2 {
+        display: none !important;
+    }
+    .sch-header {
+        justify-content: center !important;
+    }
+    .header-title label {
+        position: relative !important;
+        left: -50px !important;
+    }
+    .pr-p p {
+        font-size: 19px !important;
+        line-height: 25px !important;
+    }
+    .find-p p {
+        padding: 0 20px;
+        line-height: normal;
+        font-size: 18px;
+    }
+    .stp-p p {
+        font-size: 16px !important;
+    }
+    .fund-clo-time {
+        margin-bottom: 15px;
+    }
+    .main_row {
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+    }
+    .hmf-back .container .map-form input {
+        padding: 4px 55px 5px 55px !important;
+    }
+    .hmf-back .container .map-form span svg {
+        width: 24px;
+        height: 25px;
+    }
+    .hmf-back .container .map-form span {
+        top: 12%;
+        left: 4%;
+    }
+    .bar-flex span {
+        font-size: 14px !important;
+    }
+    .bar-star img {
+        width: 42px;
+    }
+    .cir-img {
+        width: 12% !important;
+    }
+    .share-h-btns h2 {
+        font-size: 30px !important;
+    }
+    .saint-h h1 {
+        font-size: 30px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .recent-purple {
+        height: auto !important;
+    }
+    .rp-h h1 {
+        font-size: 28px !important;
+    }
+    .full-lengthPurple .rp-flex input:nth-child(1) {
+        width: 90px !important;
+    }
+    .rp-flex input:nth-child(1), .rp-flex input:nth-child(2) {
+        padding: 6px 12px !important;
+        font-size: 16px !important;
+    }
+    .rd-yellow-h h1 {
+        font-size: 30px !important;
+    }
+    .rd-yellow {
+        padding: 15px 20px 40px !important;
+        height: auto !important;
+    }
+    .prp1-input .prp1-i1, .prp1-input .prp1-i2 {
+        padding: 6px 12px !important;
+        font-size: 16px !important;
+    }
+    .prp1-input .prp1-i1 {
+        width: 90px !important;
+    }
+    .prp1-h h1 {
+        font-size: 30px !important;
+        line-height: 30px !important;
+    }
+    .toggle-purple {
+        height: auto !important;
+        padding: 35px 20px 45px !important;
+    }
+    .mainBox-sec {
+        margin-bottom: 150px !important;
+    }
+    .colorful-arrow {
+        padding: 8px !important;
+    }
+    .colorful-arrow {
+        bottom: -10% !important;
+        left: 41% !important;
+    }
+    .colorful-arrow svg {
+        height: 18px;
+        width: 25px;
+    }
+    .saint-p {
+        font-size: 17px !important;
+        line-height: 26px !important;
+    }
+    .header-bottom {
+        padding-bottom: 520px !important;
+    }
+}
+@media screen and (max-width: 550px){
+    .top-data-btn a button {
+        width: 190px !important;
+        height: 50px !important;
+        font-size: 12px !important;
+    }
+    .header-title label {
+        left: -20px !important;
+        font-size: 18px !important;
+    }
+    .suh-report-row.mb-3 {
+        margin-bottom: 0 !important;
+    }
+    .parti-btns div button {
+        width: 190px !important;
+    }
+    .participants-h h1 {
+        font-size: 31px !important;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .gp-pink {
+        margin: 0px 0px 0 !important;
+    }
+    .new-res-h h1 {
+        font-size: 33px !important;
+        -webkit-text-stroke: 6px #000000 !important;
+    }
+    .ResourcesTemplates-sec .container {
+        max-width: 100%;
+        padding: 0 5px;
+    }
+    .saint-h h1 {
+        font-size: 28px !important;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .cE-div label {
+        font-size: 22px !important;
+    }
+}
+@media screen and (max-width: 502px){
+    .top-data-btn a button {
+        width: 165px !important;
+        height: 50px !important;
+        font-size: 12px !important;
+    }
+    .dashbaord-imgText h1 {
+        font-size: 23px !important;
+        margin-left: 0px !important;
+        margin-bottom: 25px !important;
+        -webkit-text-stroke: 4px black !important;
+        margin-top: 20px !important;
+    }
+    .reports-tb-h {
+        font-size: 40px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .manage-pr-top .tb-h {
+        font-size: 40px !important;
+        -webkit-text-stroke: 7px black !important;
+    }
+    .manage-pr-top .tb-p {
+        margin: 15px 15px !important;
+    }
+    .sp-TextLogo {
+        flex-wrap: wrap;
+    }
+    .sp-school-logo {
+        flex: unset !important;
+        width: 50%;
+        text-align: center !important;
+    }
+    .sp-school-h h1 {
+        font-size: 30px !important;
+        -webkit-text-stroke: 6px black !important;
+        margin-left: 0px !important;
+        text-align: center;
+    }
+    .sp-left {
+        padding-top: 15px !important;
+    }
+}
+@media screen and (max-width: 490px){
+    .header-title label {
+        left: -10px !important;
+        font-size: 18px !important;
+    }
+    .participants-h h1 {
+        font-size: 28px !important;
+        -webkit-text-stroke: 6px black !important;
+    }
+    .parti-btns div button {
+        width: 170px !important;
+    }
+    .owl-form label, .owl-form-row label {
+        margin-right: 0px !important;
+    }
+}
+@media screen and (max-width: 475px){
+    .dashbaord-imgText h1 {
+        font-size: 23px !important;
+        margin-left: 0px !important;
+        margin-bottom: 25px !important;
+        -webkit-text-stroke: 4px black !important;
+    }
+    .dashbaord-imgText {
+        display: block !important;
+    }
+    .cir-img {
+        width: unset !important;
+        text-align: center !important;
+    }
+    .dashbaord-imgText .cir-img img {
+        width: 30% !important;
+    }
+    .top-data-btn a button {
+        width: 165px !important;
+        height: 50px !important;
+        font-size: 12px !important;
+    }
+    .top-data-part label {
+        font-size: 18px !important;
+    }
+    .bar-star img {
+        display: none !important;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 28px !important;
+        margin-bottom: 5px !important;
+    }
+    .share-h-btns h2 {
+        font-size: 24px !important;
+    }
+    .top-h-and-icon {
+        font-size: 28px !important;
+        padding: 0 5px !important;
+        line-height: 30px !important;
+    }
+    .showing-real-data {
+        margin-top: 15px !important;
+    }
+    .tf-box .data {
+        font-size: 28px !important;
+    }
+    .tf-box h4 {
+        font-size: 17px !important;
+    }
+    .tf-box {
+        text-align: center !important;
+        width: 130px !important;
+        margin: 10px 0 !important;
+    }
+    .fundraising-header h2 {
+        font-size: 28px !important;
+    }
+    .icon {
+        width: 20px !important;
+        height: 20px !important;
+        font-size: 22px !important;
+    }
+    .fundraising-total {
+        font-size: 14px !important;
+    }
+    .card-heading h2 {
+        font-size: 28px !important;
+        white-space: nowrap !important;
+    }
+    .hp-btn {
+        font-size: 11px !important;
+        width: 90px !important;
+        padding: 5px 3px !important;
+    }
+    .side-twobtns .logOut-btn {
+        font-size: 11px !important;
+        width: 90px !important;
+        padding: 5px 3px !important;
+    }
+    .side-twobtns .shop-btn {
+        font-size: 11px !important;
+        width: 90px !important;
+        padding: 5px 3px !important;
+    }
+    .with-barImg img {
+        width: 85% !important;
+        margin-bottom: 0px !important;
+    }
+    .swiper-slide {
+        background-size: 70% 100%;
+        display: block;
+    }
+    .product-center_img {
+        margin: 20px 0 10px;
+        height: 250px;
+        text-align: center;
+    }
+    .product-center_img img {
+        width: 65%;
+    }
+    .fund-bar {
+        margin-right: 0px;
+    }
+    .pr-heading h1 {
+        font-size: 36px !important;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .dt-buttons {
+        margin: 0px;
+    }
+    .dt-buttons button {
+        margin-top: 10px !important;
+    }
+    .owl-form-row {
+        gap: 10px;
+        margin: 20px 0;
+        flex-wrap: wrap;
+    }
+    .col-lg-6.owl-col {
+        margin-top: 15px;
+    }
+    .parti-box .gp-pink .gp-inputs .gp-flex input:nth-child(1) {
+        font-size: 18px !important;
+    }
+    .parti-box .gp-pink .gp-inputs .gp-flex input:nth-child(2){
+        font-size: 18px !important;
+    }
+    .Psponsor-flex input:nth-child(1) {
+        font-size: 18px !important;
+    }
+    .Psponsor-flex input:nth-child(2) {
+        font-size: 18px !important;
+    }
+    .fund-bar {
+        margin: 0 5px 25px !important;
+    }
+    .cir-img {
+        margin-bottom: 20px !important;
+        width: 30% !important;
+        text-align: center !important;
+    }
+    .fund-bar {
+        flex-wrap: wrap !important;
+    }
+    .stp-p p {
+        font-size: 14px !important;
+    }
+    .find-h h1 {
+        font-size: 28px !important;
+        padding: 0 25px !important;
+    }
+    .hmf-back .container .map-form input::placeholder{
+        font-size: 18px !important;
+    }
+    .stp-box h1 {
+        font-size: 25px !important;
+    }
+    .hmf-back .container .map-form input {
+        padding: 4px 55px 6px 55px !important;
+    }
+    .saint-p {
+        font-size: 16px !important;
+        line-height: 22px !important;
+    }
+    .help-h2 h2 {
+        padding: 15px 10px !important;
+        font-size: 20px !important;
+    }
+    .hmf-back .container .map-form input {
+        width: 96% !important;
+    }
+    .hmf-back .container .map-form button {
+        width: 96% !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle {
+        width: 70px !important;
+        height: 70px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer {
+        gap: 5px !important;
+    }
+    .colorPinkBox {
+        padding: 15px 0px 25px !important;
+        border-radius: 25px !important;
+    }
+    .colorGreenBox {
+        padding: 15px 0px 25px !important;
+        border-radius: 25px !important;
+    }
+    .rd-yellow {
+        margin-top: 50px !important;
+    }
+}
+@media screen and (max-width: 452px){
+    .top-data-btn a button {
+        width: 320px !important;
+        height: unset !important;
+        font-size: 13px !important;
+    }
+    .bar-flex span {
+        font-size: 12px !important;
+    }
+    .card-heading h2 {
+        font-size: 22px !important;
+        white-space: normal !important;
+    }
+    .fundraising-header h2 {
+        font-size: 22px !important;
+    }
+    .icon {
+        font-size: 19px !important;
+    }
+    .cE-div label {
+        font-size: 21px !important;
+    }
+    .cE-div label {
+        height: auto !important;
+        margin-bottom: 15px !important;
+    }
+    .parti-btns div button {
+        width: 140px !important;
+        font-size: 14px !important;
+    }
+    .inp-btn button {
+        padding: 2px 9px 3px !important;
+        font-size: 15px !important;
+    }
+    .inp-btn input {
+        font-size: 14px !important;
+    }
+    .new-res-btn {
+        margin: 10px 0 10px !important;
+    }
+    .hmf-back .container form.map-form {
+        padding: 0 15px;
+    }
+    .hmf-back .container .map-form span {
+        top: 12%;
+        left: 10%;
+    }
+}
+@media screen and (max-width: 420px){
+    .bar .progress {
+        height: 25px;
+    }
+    .cE-div span {
+        padding: 5px 20px !important;
+        font-size: 13px !important;
+        margin-top: 0px !important;
+    }
+    .top-data-btn a button {
+        width: 290px !important;
+    }
+    .product-center_img {
+        height: 235px;
+        margin: 35px 0 10px;
+    }
+    .reports-tb-h {
+        font-size: 33px !important;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .manage-pr-top .tb-h {
+        font-size: 33px !important;
+        -webkit-text-stroke: 5px black !important;
+    }
+    .manage-pr-top .tb-p {
+        margin: 15px 0px !important;
+    }
+    .header-title {
+        margin-left: 30px !important;
+    }
+    .gp-pink-text h1 {
+        font-size: 55px !important;
+        line-height: 30px !important;
+    }
+    .gp-pink {
+        margin: 0px 10px 0 0 !important;
+    }
+    .new-parti-sec .card .container-fluid{
+        padding: 0;
+    }
+    .sp-threebtns button {
+        font-size: 15px !important;
+        height: 50px !important;
+        width: 260px !important;
+    }
+    .colorful-arrow svg {
+        height: 12px;
+        width: 25px;
+    }
+    .colorful-arrow {
+        padding: 6px !important;
+    }
+    .colorful-arrow {
+        bottom: -10% !important;
+        left: 40% !important;
+    }
+    .stp-box h1 {
+        font-size: 21px !important;
+    }
+    .stp-p p {
+        font-size: 10px !important;
+    }
+    .header-bottom {
+        top: 10px !important;
+    }
+    .saint-h h1 {
+        -webkit-text-stroke: 6px black !important;
+        font-size: 24px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer {
+        flex-wrap: wrap;
+    }
+}
+@media screen and (max-width: 415px){
+    .swiper-slide {
+        background-size: 75% 85%;
+        display: block;
+    }
+    .tf-box .data {
+        font-size: 25px !important;
+    }
+    .tf-box h4 {
+        font-size: 15px !important;
+    }
+}
+@media screen and (max-width: 400px){
+    .header-title label {
+        left: 0px !important;
+    }
+}
+@media screen and (max-width: 390px){
+    .hp-btn {
+        font-size: 10px !important;
+        width: 80px !important;
+        padding: 5px 3px 3px !important;
+    }
+    .side-twobtns .logOut-btn {
+        font-size: 10px !important;
+        width: 80px !important;
+        padding: 5px 3px 3px !important;
+    }
+    .side-twobtns .shop-btn {
+        font-size: 10px !important;
+        width: 80px !important;
+        padding: 5px 3px 3px !important;
+    }
+    .header-title {
+        margin-left: 10px !important;
+    }
+    .gp-pink-text h1 {
+        font-size: 45px !important;
+        line-height: 22px !important;
+    }
+    .parti-box .gp-pink .gp-inputs .gp-flex input:nth-child(1) {
+        font-size: 16px !important;
+    }
+    .parti-box .gp-pink .gp-inputs .gp-flex input:nth-child(2) {
+        font-size: 16px !important;
+    }
+    .new-res-btn {
+        margin: 10px 0 10px;
+    }
+    .inp-btn button {
+        padding: 2px 9px 3px !important;
+        font-size: 13px !important;
+    }
+    .sp-threebtns button {
+        font-size: 14px !important;
+        height: 50px !important;
+        width: 245px !important;
+    }
+    .Psponsor-flex input:nth-child(1) {
+        font-size: 16px !important;
+    }
+    .Psponsor-flex input:nth-child(2) {
+        font-size: 16px !important;
+    }
+    .prp1-h h1 {
+        font-size: 24px !important;
+        line-height: 30px !important;
+    }
+    .rd-yellow-h h1 {
+        font-size: 24px !important;
+        line-height: 40px !important;
+    }
+    .rd-yellow {
+        padding: 25px 20px 40px !important;
+    }
+    .toggle-purple {
+        padding: 25px 20px 45px !important;
+    }
+    .TwoBox {
+        gap: 10px !important;
+    }
+    .rp-h h1 {
+        font-size: 24px !important;
+    }
+    .full-lengthPurple .rp-flex input:nth-child(1) {
+        width: 30% !important;
+    }
+    .rp-flex input:nth-child(1), .rp-flex input:nth-child(2) {
+        padding: 5px 8px !important;
+        font-size: 14px !important;
+    }
+    .prp1-input .prp1-i1 {
+        width: 30% !important;
+    }
+    .prp1-input .prp1-i1, .prp1-input .prp1-i2 {
+        padding: 5px 8px !important;
+        font-size: 14px !important;
+    }
+}
+@media screen and (max-width: 380px){
+    .bar-flex span {
+        font-size: 10px !important;
+    }
+    .suh-fundraising_panel_heading {
+        font-size: 19px !important;
+    }
+    .share-h-btns h2 {
+        font-size: 19px !important;
+    }
+    .fundraising_closes_times .timer_mz .timer .circle {
+        margin-top: 8px;
+    }
+    .hmf-back .container .map-form input::placeholder {
+        font-size: 13px !important;
+    }
+    .hmf-back .container .map-form input {
+        padding: 0px 25px 6px 40px !important;
+    }
+    .hmf-back .container .map-form span svg {
+        width: 19px;
+        height: 19px;
+    }
+}
+@media screen and (max-width: 375px){
+    .header-title label {
+        left: 10px !important;
+    }
+    .top-data-btn a button {
+        width: 270px !important;
+    }
+    .product-center_img {
+        height: 190px;
+        margin-top: 40px !important;
+    }
+}
