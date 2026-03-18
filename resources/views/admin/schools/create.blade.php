@@ -79,6 +79,11 @@
               <input type="text" class="form-control" id="campaign_name" name="campaign_name" placeholder="Name" required="required" value="{{ old('campaign_name') }}">
             </div>
 
+            <div class="form-group">
+              <label for="event_name">Event Name</label>
+              <input type="text" class="form-control" id="event_name" name="event_name" placeholder="Event Name" required="required" value="{{ old('event_name') }}">
+            </div>
+
             <div class="row">
               <div class="col-6">
                 <div class="form-group">

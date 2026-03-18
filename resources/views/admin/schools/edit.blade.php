@@ -114,6 +114,11 @@
               <input value="{{ $school->campaign_name ?? '' }}" type="text" class="form-control" id="campaign_name" name="campaign_name" placeholder="Name">
             </div>
 
+            <div class="form-group">
+              <label for="event_name">Event Name</label>
+              <input type="text" class="form-control" id="event_name" name="event_name" placeholder="Event Name" value="{{ $organisationEvent->event_name ?? '' }}">
+            </div>
+
             {{-- ======= YOUR ORIGINAL FIELDS (UNCHANGED) ======= --}}
             <div class="row">
               <div class="col-6">

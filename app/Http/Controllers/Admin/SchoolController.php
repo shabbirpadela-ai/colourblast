@@ -8,11 +8,13 @@ use App\Models\School;
 use App\Models\User;
 use App\Models\SchoolForm;
 use App\Models\Child;
+use App\Models\OrganisationEvent;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Validator;
+use Illuminate\Support\Str;
 
 class SchoolController extends Controller
 {
@@ -21,6 +23,11 @@ class SchoolController extends Controller
         if (!auth('admin')->check()) {
             return redirect()->route('admin.login'); // or abort(403);
         }
+    }
+
+    private function generateEventUrl(School $school): string
+    {
+        return Str::slug(($school->campaign_name ?? 'school') . '-' . $school->id);
     }
 
     private function defaultTemplates(): array
@@ -159,6 +166,7 @@ class SchoolController extends Controller
             'dgr_accepting' => 'nullable|string',
             'beneficiary_name_ato_lookup' => 'nullable|string',
             'change_profile' => 'nullable|string',
+            'event_name' => 'required|string|max:255',
         ]);
 
         if ($validator->fails()) {
@@ -209,6 +217,13 @@ class SchoolController extends Controller
         $this->applyFileDefaultsOnCreate($school, $request);
 
         if($school->save()){
+            // Save event_name to organisation_events
+            $orgEvent = new OrganisationEvent();
+            $orgEvent->school_id = $school->id;
+            $orgEvent->event_name = $request->input('event_name');
+            $orgEvent->url = $this->generateEventUrl($school);
+            $orgEvent->save();
+
             $user = new User();
             $user->name = $request->input('school_contact_name');
             $user->email = $request->input('school_contact_email');
@@ -234,11 +249,12 @@ class SchoolController extends Controller
     public function edit($id)
     {
         $school = School::find($id);
+        $organisationEvent = OrganisationEvent::where('school_id', $id)->first();
 
         // Pass defaults so edit view can show "Default: View template"
         $defaultTemplates = $this->defaultTemplates();
 
-        return view('admin.schools.edit', compact('school', 'defaultTemplates'));
+        return view('admin.schools.edit', compact('school', 'defaultTemplates', 'organisationEvent'));
     }
 
     public function update(Request $request)
@@ -288,6 +304,19 @@ class SchoolController extends Controller
         $this->applyFileUpdatesOnEdit($school, $request);
 
         if($school->save()){
+            // Update event_name in organisation_events
+            $orgEvent = OrganisationEvent::where('school_id', $school->id)->first();
+            if ($orgEvent) {
+                $orgEvent->event_name = $request->input('event_name') ?? '';
+                $orgEvent->save();
+            } else {
+                $newOrgEvent = new OrganisationEvent();
+                $newOrgEvent->school_id = $school->id;
+                $newOrgEvent->event_name = $request->input('event_name') ?? '';
+                $newOrgEvent->url = $this->generateEventUrl($school);
+                $newOrgEvent->save();
+            }
+
             $user = User::where('email', $request->pre_school_contact_email)->first();
             if ($user) {
                 $user->name = $request->input('school_contact_name');
